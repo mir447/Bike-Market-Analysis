@@ -1,0 +1,457 @@
+Bike_Name,Brand,Price_Raw,Bike_URL,Engine_CC,Mileage,Transmission,Weight,Fuel_Tank_L,Power,Scrape_Error,Price,User_Rating,Price_Category,Engine_Category,Mileage_Category
+Ampere Magnus G Max,Ampere,"₹ 1,02,999  *",https://www.bikewale.com/ampere-bikes/magnus-g-max/,,,Automatic,116,,,,102999,4.1,Mid-Range,,
+Ampere Magnus Neo,Ampere,"₹ 90,999  *",https://www.bikewale.com/ampere-bikes/magnus/,,,Automatic,104,,,,90999,3.2,Budget,,
+Ampere Reo,Ampere,"₹ 71,999  *",https://www.bikewale.com/ampere-bikes/reo/,,,Automatic,74,,,,71999,4.3,Budget,,
+Ampere Nexus,Ampere,"₹ 1,29,999  *",https://www.bikewale.com/ampere-bikes/nexus/,,,Automatic,126.4,,,,129999,4.3,Mid-Range,,
+Aprilia RS 457,Aprilia,"₹ 4,33,410  *",https://www.bikewale.com/aprilia-bikes/rs-457/,457,24,6 Speed Manual,175,13,46.9,,433410,4.7,Premium,High,Low
+Aprilia Tuono 457,Aprilia,"₹ 4,06,169  *",https://www.bikewale.com/aprilia-bikes/tuono-457/,457,29,6 Speed Manual,175,12.7,46.9,,406169,4.7,Premium,High,Low
+Aprilia RSV4 1100 Factory,Aprilia,"₹ 33,40,763  *",https://www.bikewale.com/aprilia-bikes/rsv4-1100-factory/,1099,,6 Speed Manual,202,17.9,213.89,,3340763,5,Premium,High,
+Aprilia SR 175,Aprilia,"₹ 1,25,797  *",https://www.bikewale.com/aprilia-bikes/sr-175/,174.7,40,Automatic,,,13.08,,125797,4.2,Mid-Range,Medium,Low
+Aprilia Storm 125,Aprilia,"₹ 1,18,925  *",https://www.bikewale.com/aprilia-bikes/storm-125/,124.45,36.5,Automatic,118,6,9.97,,118925,4.5,Mid-Range,Low,Low
+Aprilia SR 160,Aprilia,"₹ 1,21,428  *",https://www.bikewale.com/aprilia-bikes/sr-160/,160.03,35,Automatic,118,6,11.11,,121428,3.7,Mid-Range,Medium,Low
+Aprilia SR 125,Aprilia,"₹ 1,13,315  *",https://www.bikewale.com/aprilia-bikes/sr-125/,124.45,39,Automatic,118,6,9.97,,113315,4.4,Mid-Range,Low,Low
+Aprilia RS 660,Aprilia,"₹ 18,95,878  *",https://www.bikewale.com/aprilia-bikes/rs-660/,659,,6 Speed Manual,183,15,98.56,,1895878,4.2,Premium,High,
+Aprilia SXR GT 175 hp-e,Aprilia,"₹ 1,30,000  *",https://www.bikewale.com/aprilia-bikes/sxr-gt-175-hp-e/,174.7,,Automatic,,,13.09,,130000,4.7,Mid-Range,Medium,
+Aprilia SXR GT 125 hp-e,Aprilia,"₹ 1,10,000  *",https://www.bikewale.com/aprilia-bikes/sxr-gt-125-hp-e/,124.45,15,Automatic,,,10.6,,110000,1.5,Mid-Range,Low,Low
+Aprilia Tuono 660,Aprilia,"₹ 18,63,817  *",https://www.bikewale.com/aprilia-bikes/tuono-660/,659,,6 Speed Manual,183,15,93.87,,1863817,5,Premium,High,
+Aprilia Tuareg 660,Aprilia,"₹ 20,14,504  *",https://www.bikewale.com/aprilia-bikes/tuareg-660/,659,,6 Speed Manual,204,18,79.12,,2014504,4.3,Premium,High,
+Ather Konarc,Ather,"₹ 1,01,217  *",https://www.bikewale.com/ather-bikes/konarc/,,,Automatic,,,,,101217,4.6,Mid-Range,,
+Ather Rizta,Ather,"₹ 1,21,147  *",https://www.bikewale.com/ather-bikes/rizta/,,,Automatic,125,,,,121147,4.4,Mid-Range,,
+Ather 450X,Ather,"₹ 1,50,512  *",https://www.bikewale.com/ather-bikes/450x/,,,Automatic,108,,,,150512,3.8,Mid-Range,,
+Ather 450S,Ather,"₹ 1,30,307  *",https://www.bikewale.com/ather-bikes/450s/,,,Automatic,108,,,,130307,4.6,Mid-Range,,
+Ather 450 Apex,Ather,"₹ 1,96,278  *",https://www.bikewale.com/ather-bikes/450-apex/,,,Automatic,111.6,,,,196278,4.6,Mid-Range,,
+Avore EX2,Avore,"₹ 1,49,999  *",https://www.bikewale.com/avore-bikes/ex2/,,,Automatic,154,,,,149999,4.2,Mid-Range,,
+Avore EX2S,Avore,"₹ 1,69,999  *",https://www.bikewale.com/avore-bikes/ex2s/,,,,157,,,,169999,4.3,Mid-Range,,
+Avore EX1,Avore,"₹ 1,24,999  *",https://www.bikewale.com/avore-bikes/ex1/,,,Automatic,145,,,,124999,3.8,Mid-Range,,
+Bajaj Pulsar N160 2V,Bajaj,"₹ 1,23,007  *",https://www.bikewale.com/bajaj-bikes/pulsar-n160/,164.82,51.6,5 Speed Manual,148,14,15.68,,123007,4.6,Mid-Range,Medium,Medium
+Bajaj Pulsar NS200,Bajaj,"₹ 1,39,314  *",https://www.bikewale.com/bajaj-bikes/pulsar-ns/,199.5,36,6 Speed Manual,158,12,24.13,,139314,4.7,Mid-Range,Medium,Low
+Bajaj Pulsar NS400Z,Bajaj,"₹ 1,91,358  *",https://www.bikewale.com/bajaj-bikes/pulsar-ns400z/,349.13,32,6 Speed Manual,176,12,40.04,,191358,4.7,Mid-Range,High,Low
+Bajaj Pulsar NS125,Bajaj,"₹ 94,043  *",https://www.bikewale.com/bajaj-bikes/pulsar-ns125/,124.45,46.9,5 Speed Manual,144,12,11.8,,94043,4.5,Budget,Low,Medium
+Bajaj Pulsar 125,Bajaj,"₹ 94,490  *",https://www.bikewale.com/bajaj-bikes/pulsar-125/,124.58,51,5 Speed Manual,131,11,11.8,,94490,4.3,Budget,Low,Medium
+Bajaj Dominar 400,Bajaj,"₹ 2,09,531  *",https://www.bikewale.com/bajaj-bikes/dominar-400/,349.13,30,6 Speed Manual,190,13,40.04,,209531,4.6,Premium,High,Low
+Bajaj Chetak,Bajaj,"₹ 1,20,237  *",https://www.bikewale.com/bajaj-bikes/chetak/,,,Automatic,,,,,120237,3.7,Mid-Range,,
+Bajaj Pulsar NS160,Bajaj,"₹ 1,26,804  *",https://www.bikewale.com/bajaj-bikes/pulsar-ns-160/,160.3,52.2,5 Speed Manual,152,12,17.03,,126804,4.6,Mid-Range,Medium,Medium
+Bajaj Pulsar RS 200,Bajaj,"₹ 1,81,960  *",https://www.bikewale.com/bajaj-bikes/rs-200/,199.5,35,6 Speed Manual,167,13,24.1,,181960,4.7,Mid-Range,Medium,Low
+Bajaj Pulsar N160 4V,Bajaj,"₹ 1,35,483  *",https://www.bikewale.com/bajaj-bikes/pulsar-n160-4v/,164.5,51.6,5 Speed Manual,151,14,18.24,,135483,4.6,Mid-Range,Medium,Medium
+Bajaj Pulsar N250,Bajaj,"₹ 1,45,485  *",https://www.bikewale.com/bajaj-bikes/pulsar-n250/,249,44,5 Speed Manual,164,14,24.1,,145485,4.5,Mid-Range,High,Medium
+Bajaj Pulsar 150,Bajaj,"₹ 1,16,355  *",https://www.bikewale.com/bajaj-bikes/pulsar-150/,149.5,48.5,5 Speed Manual,,,14,,116355,4.2,Mid-Range,Medium,Medium
+Bajaj Pulsar N250 SS,Bajaj,"₹ 1,59,406  *",https://www.bikewale.com/bajaj-bikes/pulsar-n250-ss/,249,40,6 Speed Manual,165,14,24.66,,159406,4.4,Mid-Range,High,Low
+Bajaj Pulsar 220F,Bajaj,"₹ 1,40,602  *",https://www.bikewale.com/bajaj-bikes/pulsar-220f/,220,41,5 Speed Manual,160,15,20.11,,140602,4.5,Mid-Range,High,Medium
+Bajaj Dominar 250,Bajaj,"₹ 1,86,839  *",https://www.bikewale.com/bajaj-bikes/dominar-250/,248.8,35,6 Speed Manual,180,13,26.63,,186839,4.5,Mid-Range,High,Low
+Bajaj Pulsar N125,Bajaj,"₹ 93,694  *",https://www.bikewale.com/bajaj-bikes/pulsar-n125/,124.58,60,5 Speed Manual,125,9.5,11.83,,93694,4.4,Budget,Low,Medium
+Bajaj Freedom,Bajaj,"₹ 1,04,243  *",https://www.bikewale.com/bajaj-bikes/cng-freedom-125/,125,,5 Speed Manual,149,,9.3,,104243,4.6,Mid-Range,Low,
+Bajaj Avenger Cruise 220,Bajaj,"₹ 1,35,145  *",https://www.bikewale.com/bajaj-bikes/avenger-cruise-220/,220,39,5 Speed Manual,163,13,18.76,,135145,4.4,Mid-Range,High,Low
+Bajaj Avenger Street 220,Bajaj,"₹ 1,35,085  *",https://www.bikewale.com/bajaj-bikes/avenger-street-220/,220,,5 Speed Manual,160,13,18.76,,135085,4.2,Mid-Range,High,
+Bajaj Chetak C25,Bajaj,"₹ 1,04,600  *",https://www.bikewale.com/bajaj-bikes/chetak-c25/,,,Automatic,108,,,,104600,4.5,Mid-Range,,
+Bajaj CT 110,Bajaj,"₹ 74,859  *",https://www.bikewale.com/bajaj-bikes/ct-110/,115.45,70,4 Speed Manual,127,11,8.48,,74859,4.4,Budget,Low,High
+Bajaj Platina 100,Bajaj,"₹ 71,033  *",https://www.bikewale.com/bajaj-bikes/platina-100/,99.59,75,4 Speed Manual,117,11,7.79,,71033,4.5,Budget,Low,High
+Bajaj Platina 110,Bajaj,"₹ 75,770  *",https://www.bikewale.com/bajaj-bikes/platina-110/,115.45,70,4 Speed Manual,119,11,8.48,,75770,4.4,Budget,Low,High
+Benelli 502C,Benelli,"₹ 5,80,000  *",https://www.bikewale.com/benelli-bikes/502c/,500,22,6 Speed Manual,216,21,46.8,,580000,4.4,Premium,High,Low
+Benelli TRK 552X,Benelli,"₹ 7,74,485  *",https://www.bikewale.com/benelli-bikes/trk-552x/,554,,6 Speed Manual,235,20,52,,774485,2.5,Premium,High,
+Benelli TRK 552,Benelli,"₹ 7,22,485  *",https://www.bikewale.com/benelli-bikes/trk-552/,554,,6 Speed Automatic,235,20,52,,722485,4.4,Premium,High,
+Benelli Leoncino 500,Benelli,"₹ 5,60,000  *",https://www.bikewale.com/benelli-bikes/leoncino/,500,,6 Speed Manual,207,12.7,46.8,,560000,5,Premium,High,
+BGauss C12,BGauss,"₹ 1,09,990  *",https://www.bikewale.com/bgauss-bikes/c12i/,,,Automatic,106,,,,109990,4.5,Mid-Range,,
+BGauss C12 MaxR,BGauss,"₹ 1,59,990  *",https://www.bikewale.com/bgauss-bikes/c12-maxr/,,,Automatic,126,,,,159990,3.6,Mid-Range,,
+BGauss Oowah,BGauss,"₹ 96,990  *",https://www.bikewale.com/bgauss-bikes/oowah/,,,Automatic,97,,,,96990,4.1,Budget,,
+BGauss BG RUV 350,BGauss,"₹ 1,46,990  *",https://www.bikewale.com/bgauss-bikes/ruv-350/,,,Automatic,122,,,,146990,4.6,Mid-Range,,
+BMW G310 RR,BMW,"₹ 2,90,000  *",https://www.bikewale.com/bmw-bikes/g310-rr/,312.12,30,6 Speed Manual,174,11,33.5,,290000,4.8,Premium,High,Low
+BMW S1000RR,BMW,"₹ 23,75,000  *",https://www.bikewale.com/bmw-bikes/s1000rr/,999,16,6 Speed Manual,197,16.5,206.51,,2375000,4.8,Premium,High,Low
+BMW F 450 GS,BMW,"₹ 5,35,000  *",https://www.bikewale.com/bmw-bikes/f-450-gs/,420,26,6 Speed Manual,178,14,48.67,,535000,4.4,Premium,High,Low
+BMW R 12 GS,BMW,"₹ 25,40,000  *",https://www.bikewale.com/bmw-bikes/r-12-gs/,1170,,6 Speed Manual,229,15.5,109,,2540000,4.8,Premium,High,
+BMW R 1300 GS,BMW,"₹ 23,50,000  *",https://www.bikewale.com/bmw-bikes/r1300gs/,1300,21,6 Speed Manual,237,19,145,,2350000,5,Premium,High,Low
+BMW M 1000 R,BMW,"₹ 33,50,000  *",https://www.bikewale.com/bmw-bikes/m-1000-r/,999,15.6,6 Speed Manual,210,16.5,206.5,,3350000,3,Premium,High,Low
+BMW C 400 GT,BMW,"₹ 11,50,000  *",https://www.bikewale.com/bmw-bikes/c-400-gt/,350,28,Automatic,214,12.8,33.5,,1150000,4.8,Premium,High,Low
+BMW R 1300 GS Adventure,BMW,"₹ 26,50,000  *",https://www.bikewale.com/bmw-bikes/r-1300-gs-adventure/,1300,21,6 Speed Manual,269,30,143.4,,2650000,4.9,Premium,High,Low
+BMW S 1000 R,BMW,"₹ 22,25,000  *",https://www.bikewale.com/bmw-bikes/s-1000-r/,999,16,6 Speed Manual,199,16.5,167.6,,2225000,5,Premium,High,Low
+BMW CE 02,BMW,"₹ 4,49,900  *",https://www.bikewale.com/bmw-bikes/ce-02/,,,Automatic,142,,,,449900,3.9,Premium,,
+BMW F 900 GS Adventure,BMW,"₹ 17,50,000  *",https://www.bikewale.com/bmw-bikes/f-900-gs-adventure/,895,22.7,6 Speed Manual,246,23,103.25,,1750000,4.8,Premium,High,Low
+BMW F 900 GS,BMW,"₹ 16,00,000  *",https://www.bikewale.com/bmw-bikes/f-900-gs/,895,22.7,6 Speed Manual,219,14.5,103.25,,1600000,4.9,Premium,High,Low
+BMW K 1600,BMW,"₹ 38,00,000  *",https://www.bikewale.com/bmw-bikes/k-1600/,1649,17,6 Speed Manual,344,26.5,158,,3800000,5,Premium,High,Low
+BMW R 12,BMW,"₹ 22,50,000  *",https://www.bikewale.com/bmw-bikes/r-12/,1170,19.6,6 Speed Manual,227,14,93.7,,2250000,4.3,Premium,High,Low
+BMW R 12 nine T,BMW,"₹ 23,50,000  *",https://www.bikewale.com/bmw-bikes/r-12-nine-t/,1170,19.6,6 Speed Manual,220,16,107.5,,2350000,4.8,Premium,High,Low
+BMW CE 04,BMW,"₹ 15,25,000  *",https://www.bikewale.com/bmw-bikes/ce-04/,,,Automatic,231,,,,1525000,5,Premium,,
+Bounce Infinity E1,Bounce,"₹ 1,15,605  *",https://www.bikewale.com/bounce-bikes/infinity-e1/,,,Automatic,94,,,,115605,3.5,Mid-Range,,
+Brixton Motorcycles Crossfire 500 X,Brixton Motorcycles,"₹ 4,97,277  *",https://www.bikewale.com/brixton-motorcycles-bikes/crossfire-500-x/,486,30,6 Speed Manual,190,13.5,47.6,,497277,3.3,Premium,High,Low
+Brixton Motorcycles Crossfire 500 XC,Brixton Motorcycles,"₹ 3,99,999  *",https://www.bikewale.com/brixton-motorcycles-bikes/crossfire-500-xc/,486,30,6 Speed Manual,195,13.5,47.6,,399999,5,Premium,High,Low
+Brixton Motorcycles Cromwell 1200,Brixton Motorcycles,"₹ 8,23,778  *",https://www.bikewale.com/brixton-motorcycles-bikes/cromwell-1200/,1222,,6 Speed Manual,235,16,83,,823778,4.7,Premium,High,
+Brixton Motorcycles Cromwell 1200 X,Brixton Motorcycles,"₹ 9,73,819  *",https://www.bikewale.com/brixton-motorcycles-bikes/cromwell-1200-x/,1222,25,6 Speed Manual,235,16,83,,973819,3.3,Premium,High,Low
+BSA Scrambler 650,BSA,"₹ 3,27,244  *",https://www.bikewale.com/bsa-bikes/scrambler-650/,652,,5 Speed Manual,208,12,45.62,,327244,4.4,Premium,High,
+BSA Gold Star 650,BSA,"₹ 3,44,242  *",https://www.bikewale.com/bsa-bikes/gold-star-650/,652,25,5 Speed Manual,201,12,45.6,,344242,4.6,Premium,High,Low
+Ducati Panigale V4,Ducati,"₹ 32,70,000  *",https://www.bikewale.com/ducati-bikes/panigale-v4/,1103,15,6 Speed Manual,191,17,219,,3270000,4.8,Premium,High,Low
+Ducati Panigale V4 Lamborghini,Ducati,"₹ 1,00,00,000  *",https://www.bikewale.com/ducati-bikes/panigale-v4-lamborghini/,1103,15.5,6 Speed Manual,185,17,216,,10000000,4.3,Premium,High,Low
+Ducati Panigale V4 R,Ducati,"₹ 84,99,000  *",https://www.bikewale.com/ducati-bikes/panigale-v4-r/,998,12.5,6 Speed Manual,193.5,17,221,,8499000,4.2,Premium,High,Low
+Ducati Panigale V2,Ducati,"₹ 19,51,000  *",https://www.bikewale.com/ducati-bikes/panigale-v2/,890,16.6,6 Speed Manual,200,15,118,,1951000,5,Premium,High,Low
+Ducati Monster,Ducati,"₹ 13,99,000  *",https://www.bikewale.com/ducati-bikes/monster/,890,19,6 Speed Manual,188,14,110.7,,1399000,1.7,Premium,High,Low
+Ducati SuperSport,Ducati,"₹ 17,16,100  *",https://www.bikewale.com/ducati-bikes/supersport/,937,17.8,6 Speed Manual,210,16,108.62,,1716100,4.8,Premium,High,Low
+Ducati Streetfighter V4,Ducati,"₹ 29,26,000  *",https://www.bikewale.com/ducati-bikes/streetfighter-v4/,1103,13.15,6 Speed Manual,201,16,205,,2926000,5,Premium,High,Low
+Ducati Diavel V4,Ducati,"₹ 29,66,000  *",https://www.bikewale.com/ducati-bikes/diavel-v4/,1158,15.6,6 Speed Manual,236,20,166.28,,2966000,4.7,Premium,High,Low
+Ducati Streetfighter V2,Ducati,"₹ 17,86,000  *",https://www.bikewale.com/ducati-bikes/streetfighter-v2/,890,17,6 Speed Manual,200,15,118,,1786000,4.4,Premium,High,Low
+Ducati Scrambler Icon,Ducati,"₹ 10,87,000  *",https://www.bikewale.com/ducati-bikes/scrambler-icon/,803,19,6 Speed Manual,185,13.5,71.87,,1087000,5,Premium,High,Low
+Ducati Formula 73,Ducati,"₹ 20,00,000  *",https://www.bikewale.com/ducati-bikes/formula-73/,803,,6 Speed Manual,,14.5,74.01,,2000000,4.8,Premium,High,
+Ducati XDiavel V4,Ducati,"₹ 31,51,000  *",https://www.bikewale.com/ducati-bikes/xdiavel-v4/,1158,,6 Speed Manual,,20,166.28,,3151000,4.8,Premium,High,
+Ducati Desmo450 MX Factory,Ducati,"₹ 21,26,000  *",https://www.bikewale.com/ducati-bikes/desmo450-mx-factory/,449.6,,5 Speed Manual,104,7.2,64.38,,2126000,4.8,Premium,High,
+Ducati Multistrada V4,Ducati,"₹ 25,06,000  *",https://www.bikewale.com/ducati-bikes/multistrada-v4/,1158,15,6 Speed Manual,240,22,170,,2506000,4.8,Premium,High,Low
+Ducati Hypermotard 950,Ducati,"₹ 17,10,500  *",https://www.bikewale.com/ducati-bikes/hypermotard-950/,937,19.6,6 Speed Manual,200,14.5,112.6,,1710500,4.4,Premium,High,Low
+Ducati DesertX,Ducati,"₹ 19,59,200  *",https://www.bikewale.com/ducati-bikes/desertx/,937,17.8,6 Speed Manual,223,21,108.6,,1959200,3.7,Premium,High,Low
+Ducati Scrambler Nightshift,Ducati,"₹ 13,46,600  *",https://www.bikewale.com/ducati-bikes/scrambler-nightshift/,803,19,6 Speed Manual,191,13.5,71.87,,1346600,5,Premium,High,Low
+Ducati Multistrada V4 RS,Ducati,"₹ 43,46,700  *",https://www.bikewale.com/ducati-bikes/multistrada-v4-rs/,1103,,6 Speed Manual,260,22,180,,4346700,4.5,Premium,High,
+Ducati Scrambler Full Throttle,Ducati,"₹ 13,74,000  *",https://www.bikewale.com/ducati-bikes/scrambler-full-throttle/,803,19,6 Speed Manual,185,14.5,71.87,,1374000,5,Premium,High,Low
+Ducati Multistrada V2,Ducati,"₹ 19,26,000  *",https://www.bikewale.com/ducati-bikes/multistrada-v2/,890,17,6 Speed Manual,222,19,113.98,,1926000,4.8,Premium,High,Low
+Ducati Hypermotard V2,Ducati,"₹ 16,53,000  *",https://www.bikewale.com/ducati-bikes/hypermotard-v2/,890,,6 Speed Manual,,12,120,,1653000,4.8,Premium,High,
+Ducati Multistrada V4 Rally,Ducati,"₹ 32,40,000  *",https://www.bikewale.com/ducati-bikes/multistrada-v4-rally/,1158,15,6 Speed Manual,238,30,167.62,,3240000,4.8,Premium,High,Low
+Ducati Desmo450 MX,Ducati,"₹ 17,23,600  *",https://www.bikewale.com/ducati-bikes/desmo450-mx/,449.6,,5 Speed Manual,,7.2,62.62,,1723600,4.8,Premium,High,
+Ducati Hypermotard 698 Mono,Ducati,"₹ 17,99,000  *",https://www.bikewale.com/ducati-bikes/hypermotard-698-mono/,659,20.8,6 Speed Manual,159,12,76.43,,1799000,4,Premium,High,Low
+Ducati Desmo450 EDX,Ducati,"₹ 18,55,000  *",https://www.bikewale.com/ducati-bikes/desmo450-edx/,449.6,,,107.1,8.5,64.38,,1855000,4.8,Premium,High,
+E3 Electric E3 Trion,E3 Electric,"₹ 99,999  *",https://www.bikewale.com/e3-electric-bikes/e3-trion/,,,Automatic,118,,,,99999,3,Budget,,
+Evolet Pony,Evolet,"₹ 59,999  *",https://www.bikewale.com/evolet-bikes/pony/,,,Automatic,76,,,,59999,4.5,Budget,,
+Evolet Derby,Evolet,"₹ 78,999  *",https://www.bikewale.com/evolet-bikes/derby/,,,Automatic,76,,,,78999,4.4,Budget,,
+Ferrato FEV 650,Ferrato,"₹ 1,74,339  *",https://www.bikewale.com/ferrato-bikes/fev-650/,,,Automatic,164,,,,174339,3.8,Mid-Range,,
+Gemopai Ryder,Gemopai,"₹ 70,850  *",https://www.bikewale.com/gemopai-bikes/ryder/,,,Automatic,80,,,,70850,3.4,Budget,,
+Gemopai Astrid Lite,Gemopai,"₹ 1,11,195  *",https://www.bikewale.com/gemopai-bikes/astrid-lite/,,,Automatic,95,,,,111195,2.8,Mid-Range,,
+Gemopai Ryder SuperMax,Gemopai,"₹ 79,999  *",https://www.bikewale.com/gemopai-bikes/ryder-supermax/,,,Automatic,80,,,,79999,4.3,Budget,,
+Harley-Davidson X440,Harley-Davidson,"₹ 2,35,000  *",https://www.bikewale.com/harleydavidson-bikes/x440/,440,35,6 Speed Manual,190.5,13.5,27,,235000,4.8,Premium,High,Low
+Harley-Davidson X440 T,Harley-Davidson,"₹ 2,86,000  *",https://www.bikewale.com/harleydavidson-bikes/x440-t/,440,30,6 Speed Manual,192,13.5,27.37,,286000,4.8,Premium,High,Low
+Harley-Davidson Sportster S,Harley-Davidson,"₹ 18,05,000  *",https://www.bikewale.com/harleydavidson-bikes/sportster-s/,1252,20,6 Speed Manual,228,11.8,120.69,,1805000,4.9,Premium,High,Low
+Harley-Davidson Nightster,Harley-Davidson,"₹ 14,54,000  *",https://www.bikewale.com/harleydavidson-bikes/nightster/,975,18,6 Speed Manual,221,11.7,88.5,,1454000,4.9,Premium,High,Low
+Harley-Davidson Fat Bob,Harley-Davidson,"₹ 22,96,641  *",https://www.bikewale.com/harleydavidson-bikes/fat-bob/,1868,18,6 Speed Manual,306,13.2,92.5,,2296641,4.8,Premium,High,Low
+Harley-Davidson Fat Boy,Harley-Davidson,"₹ 28,03,000  *",https://www.bikewale.com/harleydavidson-bikes/fat-boy/,1868,18,6 Speed Manual,317,18.9,93.87,,2803000,4.8,Premium,High,Low
+Harley-Davidson Road Glide,Harley-Davidson,"₹ 45,75,000  *",https://www.bikewale.com/harleydavidson-bikes/road-glide/,1923,16,6 Speed Manual,380,22.7,107.2,,4575000,3.3,Premium,High,Low
+Harley-Davidson Breakout,Harley-Davidson,"₹ 34,36,000  *",https://www.bikewale.com/harleydavidson-bikes/breakout/,1923,17.8,6 Speed Manual,310,18.9,101.9,,3436000,2.8,Premium,High,Low
+Harley-Davidson Street Bob,Harley-Davidson,"₹ 20,23,000  *",https://www.bikewale.com/harleydavidson-bikes/street-bob/,1923,18,6 Speed Manual,293,13.2,91.18,,2023000,3.3,Premium,High,Low
+Harley-Davidson Nightster Special,Harley-Davidson,"₹ 15,38,000  *",https://www.bikewale.com/harleydavidson-bikes/nightster-special/,975,18,6 Speed Manual,225,11.7,88.5,,1538000,4.8,Premium,High,Low
+Harley-Davidson PAN America 1250 Special,Harley-Davidson,"₹ 27,16,000  *",https://www.bikewale.com/harleydavidson-bikes/pan-america-1250-special/,1252,18,6 Speed Manual,258,21.2,150.19,,2716000,4.8,Premium,High,Low
+Harley-Davidson Heritage Classic,Harley-Davidson,"₹ 25,71,000  *",https://www.bikewale.com/harleydavidson-bikes/heritage-classic/,1868,18,6 Speed Manual,330,18.9,93.87,,2571000,2.5,Premium,High,Low
+Harley-Davidson Street Glide,Harley-Davidson,"₹ 42,50,000  *",https://www.bikewale.com/harleydavidson-bikes/street-glide/,1923,16,6 Speed Manual,368,22.7,107.2,,4250000,5,Premium,High,Low
+Hero Xtreme 125R,Hero,"₹ 92,865  *",https://www.bikewale.com/hero-bikes/xtreme-125r/,124.7,66,5 Speed Manual,136,10,11.4,,92865,4.6,Budget,Low,High
+Hero Splendor Plus,Hero,"₹ 77,835  *",https://www.bikewale.com/hero-bikes/splendor-plus/,97.2,63,4 Speed Manual,112,9.8,7.91,,77835,4.6,Budget,Low,High
+Hero Xpulse 200 4V,Hero,"₹ 1,49,482  *",https://www.bikewale.com/hero-bikes/xpulse-200-4v/,199.6,32.9,5 Speed Manual,159,13,18.9,,149482,4.5,Mid-Range,Medium,Low
+Hero Xtreme 160R 4V,Hero,"₹ 1,27,000  *",https://www.bikewale.com/hero-bikes/xtreme-160r-4v/,163,45,5 Speed Manual,149,12,16.87,,127000,4.6,Mid-Range,Medium,Medium
+Hero Glamour X 125,Hero,"₹ 90,401  *",https://www.bikewale.com/hero-bikes/glamour-x-125/,124.7,65,5 Speed Manual,125.5,10,11.4,,90401,4.6,Budget,Low,High
+Hero Xtreme 250R,Hero,"₹ 1,84,000  *",https://www.bikewale.com/hero-bikes/xtreme-250r/,249.03,36,6 Speed Manual,167.7,11.5,29.5,,184000,4.6,Mid-Range,High,Low
+Hero Xoom 125,Hero,"₹ 86,870  *",https://www.bikewale.com/hero-bikes/xoom-125/,124.6,52.8,Automatic,120,5,9.8,,86870,4.2,Budget,Low,Medium
+Hero Xpulse 210,Hero,"₹ 1,68,227  *",https://www.bikewale.com/hero-bikes/xpulse-210/,210,37,6 Speed Manual,168,13,24.2,,168227,4.4,Mid-Range,High,Low
+Hero HF Deluxe,Hero,"₹ 58,671  *",https://www.bikewale.com/hero-bikes/hf-deluxe/,97.2,65,4 Speed Manual,110,9.1,7.91,,58671,4.5,Budget,Low,High
+Hero Xtreme 160R,Hero,"₹ 1,13,653  *",https://www.bikewale.com/hero-bikes/xtreme/,163.2,49.65,5 Speed Manual,139.5,12,14.79,,113653,4.4,Mid-Range,Medium,Medium
+Hero Passion Plus,Hero,"₹ 81,048  *",https://www.bikewale.com/hero-bikes/passion-plus/,97.2,71,4 Speed Manual,115,11,7.91,,81048,4.6,Budget,Low,High
+Hero Destini 125,Hero,"₹ 82,424  *",https://www.bikewale.com/hero-bikes/destini-125/,124.6,56.2,Automatic,115,5.3,9,,82424,4.6,Budget,Low,Medium
+Hero Splendor Plus Xtec,Hero,"₹ 82,581  *",https://www.bikewale.com/hero-bikes/splendor-plus-xtec/,97.2,73,4 Speed Manual,112,9.8,7.9,,82581,4.6,Budget,Low,High
+Hero Xoom 160,Hero,"₹ 1,44,430  *",https://www.bikewale.com/hero-bikes/xoom-160/,156,41.5,Automatic,142.5,7,14.6,,144430,4.7,Mid-Range,Medium,Medium
+Hero Super Splendor Xtec 2.0,Hero,"₹ 86,507  *",https://www.bikewale.com/hero-bikes/super-splendor-xtec-20/,124.7,75,5 Speed Manual,122,12,10.7,,86507,4.3,Budget,Low,High
+Hero Pleasure Plus,Hero,"₹ 70,920  *",https://www.bikewale.com/hero-bikes/pleasure-plus/,110.9,50,Automatic,104,4.8,8,,70920,4.5,Budget,Low,Medium
+Hero Destini 110,Hero,"₹ 76,400  *",https://www.bikewale.com/hero-bikes/destini-110/,110.9,56.2,Automatic,114,5.3,8.07,,76400,4.5,Budget,Low,Medium
+Hero Super Splendor Xtec,Hero,"₹ 84,510  *",https://www.bikewale.com/hero-bikes/super-splendor/,124.7,69,5 Speed Manual,122,12,10.72,,84510,4.5,Budget,Low,High
+Hero Glamour,Hero,"₹ 85,628  *",https://www.bikewale.com/hero-bikes/glamour/,124.7,65,5 Speed Manual,121.3,10,10.39,,85628,4.1,Budget,Low,High
+Hero Xoom 110,Hero,"₹ 78,922  *",https://www.bikewale.com/hero-bikes/xoom/,110.9,45,Automatic,108,5.2,8.05,,78922,4.3,Budget,Low,Medium
+Hero Splendor Plus Flex Fuel,Hero,"₹ 81,984  *",https://www.bikewale.com/hero-bikes/splendor-plus-flex-fuel/,97.2,62,4 Speed Manual,113,9.8,8.44,,81984,4.6,Budget,Low,High
+Hero HF Deluxe Flex Fuel,Hero,"₹ 69,907  *",https://www.bikewale.com/hero-bikes/hf-deluxe-flex-fuel/,97.2,65,4 Speed Manual,112.5,9.6,8.44,,69907,4.3,Budget,Low,High
+Hero Pleasure Plus Xtec,Hero,"₹ 78,504  *",https://www.bikewale.com/hero-bikes/pleasure-plus-xtec/,110.9,50,Automatic,106,4.8,8,,78504,3.9,Budget,Low,Medium
+Hero Karizma XMR,Hero,"₹ 1,86,771  *",https://www.bikewale.com/hero-bikes/karizma-xmr/,210,35,6 Speed Manual,163.5,11,25.15,,186771,4.4,Mid-Range,High,Low
+Hero Destini Prime,Hero,"₹ 78,323  *",https://www.bikewale.com/hero-bikes/destini-prime/,124.6,49,Automatic,115,5,9,,78323,4.5,Budget,Low,Medium
+Honda SP 125,Honda,"₹ 90,667  *",https://www.bikewale.com/honda-bikes/sp-125/,123.94,63,5 Speed Manual,116,11,10.72,,90667,4.6,Budget,Low,High
+Honda Rebel 300,Honda,"₹ 2,22,000  *",https://www.bikewale.com/honda-bikes/rebel-300/,286.01,26,6 Speed Manual,173,11.2,27.2,,222000,4.8,Premium,High,Low
+Honda CB350,Honda,"₹ 1,95,608  *",https://www.bikewale.com/honda-bikes/cb350/,348.36,35,5 Speed Manual,181,15,20.78,,195608,4.6,Mid-Range,High,Low
+Honda Activa,Honda,"₹ 78,947  *",https://www.bikewale.com/honda-bikes/activa-6g/,109.51,47,Automatic,106,5.3,7.88,,78947,4.4,Budget,Low,Medium
+Honda CB350RS,Honda,"₹ 1,99,900  *",https://www.bikewale.com/honda-bikes/cb350rs/,348.36,35,5 Speed Manual,180,15,20.78,,199900,4.6,Mid-Range,High,Low
+Honda Shine 125,Honda,"₹ 83,706  *",https://www.bikewale.com/honda-bikes/shine-125/,123.94,55,5 Speed Manual,113,10.5,10.63,,83706,4.4,Budget,Low,Medium
+Honda CB 125 Hornet,Honda,"₹ 1,15,324  *",https://www.bikewale.com/honda-bikes/cb-125-hornet/,123.94,55,5 Speed Manual,124,12,10.99,,115324,4.6,Mid-Range,Low,Medium
+Honda Unicorn,Honda,"₹ 1,15,269  *",https://www.bikewale.com/honda-bikes/unicorn/,162.71,50,5 Speed Manual,139,13,13,,115269,4.4,Mid-Range,Medium,Medium
+Honda Rebel 500,Honda,"₹ 4,49,900  *",https://www.bikewale.com/honda-bikes/rebel-500/,471,,,191,,46,,449900,4.6,Premium,High,
+Honda Activa 125,Honda,"₹ 92,794  *",https://www.bikewale.com/honda-bikes/activa-125/,123.92,47,Automatic,107,5.3,8.3,,92794,4.5,Budget,Low,Medium
+Honda SP160,Honda,"₹ 1,17,903  *",https://www.bikewale.com/honda-bikes/sp160/,162.71,50,5 Speed Manual,138,12,13.27,,117903,4.5,Mid-Range,Medium,Medium
+Honda CB350C,Honda,"₹ 2,00,300  *",https://www.bikewale.com/honda-bikes/cb350c/,348.36,38,5 Speed Manual,186,15.2,20.7,,200300,4.8,Premium,High,Low
+Honda Shine 100,Honda,"₹ 65,970  *",https://www.bikewale.com/honda-bikes/shine-100/,98.98,65,4 Speed Manual,99,9,7.28,,65970,4.6,Budget,Low,High
+Honda Hornet 2.0,Honda,"₹ 1,49,652  *",https://www.bikewale.com/honda-bikes/hornet/,184.4,42.3,5 Speed Manual,142,12,17.03,,149652,4.2,Mid-Range,Medium,Medium
+Honda Dio,Honda,"₹ 75,080  *",https://www.bikewale.com/honda-bikes/dio/,109.51,48,Automatic,106,5.3,7.75,,75080,4.6,Budget,Low,Medium
+Honda Dio 125,Honda,"₹ 94,277  *",https://www.bikewale.com/honda-bikes/dio-125/,123.92,47,Automatic,105,5.3,8.19,,94277,4.6,Budget,Low,Medium
+Honda NX200,Honda,"₹ 1,60,641  *",https://www.bikewale.com/honda-bikes/nx200/,184.4,42,5 Speed Manual,148,12,16.76,,160641,4.6,Mid-Range,Medium,Medium
+Honda ADV 160,Honda,"₹ 1,70,000  *",https://www.bikewale.com/honda-bikes/adv-160/,156.9,48,Automatic,137,8.1,16,,170000,4.3,Mid-Range,Medium,Medium
+Honda XR300 Rally,Honda,"₹ 1,99,900  *",https://www.bikewale.com/honda-bikes/xr300-rally/,293.5,,,,,,,199900,4.5,Mid-Range,High,
+Honda CB500,Honda,"₹ 2,75,048  *",https://www.bikewale.com/honda-bikes/cb500/,501.7,,5 Speed Manual,189,15.2,27.7,,275048,4.4,Premium,High,
+Honda Activa e,Honda,"₹ 1,20,133  *",https://www.bikewale.com/honda-bikes/activa-e/,,,Automatic,118,,,,120133,4.5,Mid-Range,,
+Honda Livo,Honda,"₹ 81,028  *",https://www.bikewale.com/honda-bikes/livo/,109.51,60,4 Speed Manual,112,9,8.67,,81028,4.4,Budget,Low,Medium
+Honda QC1,Honda,"₹ 90,708  *",https://www.bikewale.com/honda-bikes/qc1/,,,Automatic,89.5,,,,90708,4.2,Budget,,
+Honda XR300L,Honda,"₹ 1,83,000  *",https://www.bikewale.com/honda-bikes/xr300l/,293.5,,,,,,,183000,4.3,Mid-Range,High,
+Honda CBR1000RR-R Fireblade,Honda,"₹ 33,50,000  *",https://www.bikewale.com/honda-bikes/cbr1000rr-r-fireblade/,1000,,,201,16.5,214.56,,3350000,3.7,Premium,High,
+Honda Goldwing,Honda,"₹ 44,30,000  *",https://www.bikewale.com/honda-bikes/Goldwing/,1833,16,7 Speed Automatic,390,21.1,124.7,,4430000,3.8,Premium,High,Low
+Honda NX500,Honda,"₹ 7,43,900  *",https://www.bikewale.com/honda-bikes/nx500/,471,26.5,6 Speed Manual,196,17.5,46.9,,743900,3.9,Premium,High,Low
+Honda QC3,Honda,"₹ 1,35,000  *",https://www.bikewale.com/honda-bikes/qc3/,,,Automatic,110,,,,135000,3.3,Mid-Range,,
+Honda CB750 Hornet,Honda,"₹ 10,49,000  *",https://www.bikewale.com/honda-bikes/cb750-hornet/,755,,6 Speed Manual,191,15,90.5,,1049000,3.3,Premium,High,
+Honda CB1000 Hornet,Honda,"₹ 13,29,390  *",https://www.bikewale.com/honda-bikes/cb1000-hornet/,999,,6 Speed Manual,211,17,155,,1329390,4.8,Premium,High,
+Honda Transalp XL750,Honda,"₹ 13,20,000  *",https://www.bikewale.com/honda-bikes/transalp-xl750/,755,,6 Speed Manual,208,16.9,90.5,,1320000,4.6,Premium,High,
+Hop Electric OXO,Hop Electric,"₹ 1,33,999  *",https://www.bikewale.com/hop-electric-bikes/oxo/,,,Automatic,140,,,,133999,3.6,Mid-Range,,
+Hop Electric LEO,Hop Electric,"₹ 84,360  *",https://www.bikewale.com/hop-electric-bikes/leo/,,,Automatic,77,,,,84360,3,Budget,,
+Husqvarna Vitpilen 250,Husqvarna,"₹ 2,27,769  *",https://www.bikewale.com/husqvarna-bikes/vitpilen-250/,249,37,6 Speed Manual,163.8,13.5,30.57,,227769,4.8,Premium,High,Low
+Husqvarna Svartpilen 401,Husqvarna,"₹ 3,00,369  *",https://www.bikewale.com/husqvarna-bikes/svartpilen-401/,398.63,29,6 Speed Manual,171.2,13.5,45.3,,300369,4.8,Premium,High,Low
+Indian Scout Bobber,Indian,"₹ 14,95,115  *",https://www.bikewale.com/indian-bikes/scout-bobber/,1250,21,,246,13,106.46,,1495115,4.9,Premium,High,Low
+Indian Scout Sixty Bobber,Indian,"₹ 13,88,244  *",https://www.bikewale.com/indian-bikes/scout-sixty-bobber/,999,,,243,13,86.18,,1388244,5,Premium,High,
+Indian Chief Dark Horse,Indian,"₹ 21,58,779  *",https://www.bikewale.com/indian-bikes/chief-dark-horse/,1890,14,6 Speed Manual,304,15.1,,,2158779,4.6,Premium,High,Low
+Indian Scout Classic,Indian,"₹ 14,98,321  *",https://www.bikewale.com/indian-bikes/scout-classic/,1250,,,252,13,106.46,,1498321,4.9,Premium,High,
+Indian Super Scout,Indian,"₹ 17,25,954  *",https://www.bikewale.com/indian-bikes/super-scout/,1250,,,268,13,106.46,,1725954,5,Premium,High,
+Indian 101 Scout,Indian,"₹ 17,08,855  *",https://www.bikewale.com/indian-bikes/101-scout/,1250,,,249,13,112.54,,1708855,5,Premium,High,
+Indian Scout Sixty Classic,Indian,"₹ 14,34,198  *",https://www.bikewale.com/indian-bikes/scout-sixty-classic/,999,,,241,13,86.18,,1434198,4.9,Premium,High,
+Indian Super Chief Limited,Indian,"₹ 24,38,944  *",https://www.bikewale.com/indian-bikes/super-chief-limited/,1890,14,6 Speed Manual,335,15.1,,,2438944,4.5,Premium,High,Low
+Indian Chief Bobber Dark Horse,Indian,"₹ 22,86,943  *",https://www.bikewale.com/indian-bikes/chief-bobber-dark-horse/,1890,14,6 Speed Manual,315,15.1,,,2286943,5,Premium,High,Low
+Indian Sport Scout,Indian,"₹ 15,05,802  *",https://www.bikewale.com/indian-bikes/sport-scout/,1250,,,248,13,106.46,,1505802,5,Premium,High,
+Indian Sport Scout Sixty,Indian,"₹ 14,19,237  *",https://www.bikewale.com/indian-bikes/sport-scout-sixty/,999,,,241,13,86.18,,1419237,4.9,Premium,High,
+iVOOMi S1,iVOOMi,"₹ 79,999  *",https://www.bikewale.com/ivoomi-bikes/s1/,,,Automatic,84,,,,79999,4.4,Budget,,
+iVOOMi Jeet X,iVOOMi,"₹ 84,999  *",https://www.bikewale.com/ivoomi-bikes/jeet-x/,,,Automatic,94,,,,84999,3.2,Budget,,
+Jawa All Stars 42 Bobber,Jawa,"₹ 2,10,985  *",https://www.bikewale.com/jawa-bikes/42-bobber/,334,30,6 Speed Manual,185,12.5,29.51,,210985,4.6,Premium,High,Low
+Jawa All Stars 42 FJ,Jawa,"₹ 2,03,531  *",https://www.bikewale.com/jawa-bikes/42-fj/,334,30,6 Speed Manual,184,12,28.77,,203531,4.5,Premium,High,Low
+Jawa All Stars 42,Jawa,"₹ 1,86,925  *",https://www.bikewale.com/jawa-bikes/42/,294.72,34,6 Speed Manual,184,13.2,26.94,,186925,3.7,Mid-Range,High,Low
+Jawa Perak,Jawa,"₹ 2,21,819  *",https://www.bikewale.com/jawa-bikes/perak/,334,30,6 Speed Manual,185,13.2,30.2,,221819,4.6,Premium,High,Low
+Jawa 350,Jawa,"₹ 1,84,465  *",https://www.bikewale.com/jawa-bikes/350/,334,30,6 Speed Manual,194,13.2,22.26,,184465,3.8,Mid-Range,High,Low
+Joy e-bike Gen Nxt,Joy e-bike,"₹ 60,825  *",https://www.bikewale.com/joyebike-bikes/gen-nxt/,,,Automatic,70,,,,60825,3.1,Budget,,
+Joy e-bike Wolf,Joy e-bike,"₹ 61,875  *",https://www.bikewale.com/joyebike-bikes/wolf/,,,Automatic,67,,,,61875,2.3,Budget,,
+Joy e-bike Glob,Joy e-bike,"₹ 70,000  *",https://www.bikewale.com/joyebike-bikes/glob/,,,Automatic,66,,,,70000,2.6,Budget,,
+Joy e-bike Mihos,Joy e-bike,"₹ 1,13,000  *",https://www.bikewale.com/joyebike-bikes/mihos/,,,Automatic,110,,,,113000,3.6,Mid-Range,,
+Kawasaki Z900,Kawasaki,"₹ 9,99,000  *",https://www.bikewale.com/kawasaki-bikes/z900/,948,21,6 Speed Manual,212,17,123.6,,999000,4.9,Premium,High,Low
+Kawasaki Ninja 300,Kawasaki,"₹ 3,34,000  *",https://www.bikewale.com/kawasaki-bikes/ninja-300/,296,27,6 Speed Manual,179,17,38.88,,334000,4.4,Premium,High,Low
+Kawasaki Ninja ZX-10R,Kawasaki,"₹ 20,79,000  *",https://www.bikewale.com/kawasaki-bikes/ninja-zx-10r/,998,25,6 Speed Manual,207,17,193,,2079000,5,Premium,High,Low
+Kawasaki Ninja ZX-6R,Kawasaki,"₹ 12,49,000  *",https://www.bikewale.com/kawasaki-bikes/ninja-zx-6r/,636,22,6 Speed Manual,198,17,122.03,,1249000,4.8,Premium,High,Low
+Kawasaki Z300,Kawasaki,"₹ 3,24,000  *",https://www.bikewale.com/kawasaki-bikes/z300/,296,26.5,6 Speed Manual,175,17,40,,324000,3.1,Premium,High,Low
+Kawasaki W175,Kawasaki,"₹ 1,15,000  *",https://www.bikewale.com/kawasaki-bikes/w175/,177,42.5,5 Speed Manual,135,12,12.8,,115000,4.2,Mid-Range,Medium,Medium
+Kawasaki Ninja 500,Kawasaki,"₹ 5,66,000  *",https://www.bikewale.com/kawasaki-bikes/ninja-500/,451,21,6 Speed Manual,171,14,44.7,,566000,4.8,Premium,High,Low
+Kawasaki Z650,Kawasaki,"₹ 7,26,000  *",https://www.bikewale.com/kawasaki-bikes/z650/,649,27,6 Speed Manual,191,15,67.31,,726000,4.9,Premium,High,Low
+Kawasaki Z650S,Kawasaki,"₹ 7,59,000  *",https://www.bikewale.com/kawasaki-bikes/z650s/,649,,6 Speed Manual,175,15,67.32,,759000,4.9,Premium,High,
+Kawasaki Ninja H2 SX SE,Kawasaki,"₹ 36,28,000  *",https://www.bikewale.com/kawasaki-bikes/ninja-h2-sx-se/,998,,6 Speed Manual,268,19,197.2,,3628000,4.9,Premium,High,
+Kawasaki Z1100,Kawasaki,"₹ 12,79,000  *",https://www.bikewale.com/kawasaki-bikes/z1100/,1099,18,6 Speed Manual,221,17,134.1,,1279000,4.9,Premium,High,Low
+Kawasaki KLX230,Kawasaki,"₹ 2,19,000  *",https://www.bikewale.com/kawasaki-bikes/klx230/,233,36,6 Speed Manual,139,7.5,18.37,,219000,3.3,Premium,High,Low
+Kawasaki Ninja 650,Kawasaki,"₹ 7,91,000  *",https://www.bikewale.com/kawasaki-bikes/ninja-650/,649,,6 Speed Manual,196,15,67.3,,791000,4.7,Premium,High,
+Kawasaki Ninja 300 [2026],Kawasaki,"₹ 3,17,000  *",https://www.bikewale.com/kawasaki-bikes/ninja-300-2026/,296,26.5,6 Speed Manual,179,17,38.88,,317000,4.4,Premium,High,Low
+Kawasaki Eliminator,Kawasaki,"₹ 6,16,000  *",https://www.bikewale.com/kawasaki-bikes/eliminator/,451,29,6 Speed Manual,176,13,44.7,,616000,4.7,Premium,High,Low
+Kawasaki Vulcan S,Kawasaki,"₹ 8,13,000  *",https://www.bikewale.com/kawasaki-bikes/vulcan-s/,649,,6 Speed Manual,,14,59.94,,813000,5,Premium,High,
+Kawasaki Versys-X 300,Kawasaki,"₹ 3,49,000  *",https://www.bikewale.com/kawasaki-bikes/versys-x-300/,296,,6 Speed Manual,175,17,38.8,,349000,4,Premium,High,
+Kawasaki Z650RS,Kawasaki,"₹ 7,83,000  *",https://www.bikewale.com/kawasaki-bikes/z650rs/,649,,6 Speed Manual,192,12,67.07,,783000,4.3,Premium,High,
+Kawasaki Ninja 1100SX,Kawasaki,"₹ 14,42,000  *",https://www.bikewale.com/kawasaki-bikes/ninja-1100sx/,1099,17.8,6 Speed Manual,238,19,134.1,,1442000,4.7,Premium,High,Low
+Kawasaki Versys 650 [2026],Kawasaki,"₹ 8,63,000  *",https://www.bikewale.com/kawasaki-bikes/versys-650-2026/,649,19.4,6 Speed Manual,218,21,65.7,,863000,4.9,Premium,High,Low
+Kawasaki KLX230R [2025],Kawasaki,"₹ 1,79,000  *",https://www.bikewale.com/kawasaki-bikes/klx230r-2025/,233,,6 Speed Manual,129,7.5,18.74,,179000,4.6,Mid-Range,High,
+Kawasaki Ninja 650 [2025],Kawasaki,"₹ 7,77,000  *",https://www.bikewale.com/kawasaki-bikes/ninja-650-2025/,649,,6 Speed Manual,196,15,67.3,,777000,4.8,Premium,High,
+Kawasaki Vulcan S [2027],Kawasaki,"₹ 8,23,000  *",https://www.bikewale.com/kawasaki-bikes/vulcan-s-2027/,649,,6 Speed Manual,,14,59.94,,823000,3.3,Premium,High,
+Kawasaki KLX230R S,Kawasaki,"₹ 1,89,000  *",https://www.bikewale.com/kawasaki-bikes/klx230r-s/,233,,6 Speed Manual,129,7.5,18.74,,189000,3,Mid-Range,High,
+Kawasaki Z650RS [2025],Kawasaki,"₹ 7,69,000  *",https://www.bikewale.com/kawasaki-bikes/z650rs-2025/,649,,6 Speed Manual,192,12,67.31,,769000,4.7,Premium,High,
+Kawasaki Ninja 1100SX [2025],Kawasaki,"₹ 14,42,000  *",https://www.bikewale.com/kawasaki-bikes/ninja-1100sx-2025/,1099,17.8,6 Speed Manual,238,19,134.1,,1442000,4.9,Premium,High,Low
+Kawasaki Versys-X 300 [2025],Kawasaki,"₹ 3,49,000  *",https://www.bikewale.com/kawasaki-bikes/versys-x-300-2025/,296,,6 Speed Manual,179,17,38.8,,349000,4,Premium,High,
+Kawasaki KLX230 [2025],Kawasaki,"₹ 1,84,000  *",https://www.bikewale.com/kawasaki-bikes/klx230-2025/,233,38,6 Speed Manual,139,7.5,18.37,,184000,4.8,Mid-Range,High,Low
+Kawasaki KLX230 S,Kawasaki,"₹ 2,19,000  *",https://www.bikewale.com/kawasaki-bikes/klx230-s/,233,36,6 Speed Manual,139,7.5,18.37,,219000,4.9,Premium,High,Low
+Kawasaki Versys 650 [2027],Kawasaki,"₹ 8,63,000  *",https://www.bikewale.com/kawasaki-bikes/versys-650-2027/,649,19.4,6 Speed Manual,218,21,65.7,,863000,4.9,Premium,High,Low
+Kawasaki Versys 1100,Kawasaki,"₹ 13,89,000  *",https://www.bikewale.com/kawasaki-bikes/versys-1100/,1099,17.8,6 Speed Manual,257,21,132.76,,1389000,2.5,Premium,High,Low
+Kawasaki KLX450R,Kawasaki,"₹ 9,61,000  *",https://www.bikewale.com/kawasaki-bikes/klx450r/,449,,5 Speed Manual,126,8,,,961000,4.5,Premium,High,
+Kawasaki KLX230RS [2023-2025],Kawasaki,"₹ 4,81,000  *",https://www.bikewale.com/kawasaki-bikes/klx230rs-2023-2025/,233,,6 Speed Manual,115,6.6,19.57,,481000,5,Premium,High,
+Kawasaki KX112,Kawasaki,"₹ 4,50,000  *",https://www.bikewale.com/kawasaki-bikes/kx112/,112,,6 Speed Manual,77,5,,,450000,4.5,Premium,Low,
+Kawasaki KX450,Kawasaki,"₹ 9,92,000  *",https://www.bikewale.com/kawasaki-bikes/kx450/,449,,5 Speed Manual,110.2,6.2,,,992000,5,Premium,High,
+Kawasaki Versys 1100 [2025],Kawasaki,"₹ 13,79,000  *",https://www.bikewale.com/kawasaki-bikes/versys-1100-2025/,1099,17.8,6 Speed Manual,257,21,132.76,,1379000,4.5,Premium,High,Low
+Kawasaki KX 85,Kawasaki,"₹ 3,88,000  *",https://www.bikewale.com/kawasaki-bikes/kx-85/,84,,6 Speed Manual,74.6,5,,,388000,5,Premium,Low,
+Kawasaki KLX110R L,Kawasaki,"₹ 2,88,000  *",https://www.bikewale.com/kawasaki-bikes/klx110r-l/,112,,4 Speed Manual,76,3.6,,,288000,4.7,Premium,Low,
+Kawasaki KLX 140R F,Kawasaki,"₹ 3,79,000  *",https://www.bikewale.com/kawasaki-bikes/klx-140r-f/,144,,5 Speed Manual,99,5.8,11.1,,379000,2.5,Premium,Medium,
+Keeway V302C,Keeway,"₹ 4,49,000  *",https://www.bikewale.com/keeway-bikes/v302c/,298,36,6 Speed Manual,167,15,29.09,,449000,4.5,Premium,High,Low
+Keeway SR125,Keeway,"₹ 1,29,000  *",https://www.bikewale.com/keeway-bikes/sr125/,125,47,5 Speed Manual,120,14.5,9.56,,129000,4.2,Mid-Range,Low,Medium
+Keeway SR250,Keeway,"₹ 1,59,000  *",https://www.bikewale.com/keeway-bikes/sr250/,223,35.5,5 Speed Manual,120,14.2,15.78,,159000,3.4,Mid-Range,High,Low
+Keeway Hypevolt-R,Keeway,"₹ 1,99,000  *",https://www.bikewale.com/keeway-bikes/hypevolt-r/,,,Automatic,140,,,,199000,3.5,Mid-Range,,
+Kinetic DX,Kinetic,"₹ 1,11,570  *",https://www.bikewale.com/kinetic-bikes/dx/,,,Automatic,90,,,,111570,4.6,Mid-Range,,
+Kinetic Green E Luna,Kinetic Green,"₹ 69,990  *",https://www.bikewale.com/kinetic-green-bikes/e-luna/,,,Automatic,96,,,,69990,4,Budget,,
+Kinetic Green Zing,Kinetic Green,"₹ 71,990  *",https://www.bikewale.com/kinetic-green-bikes/zing/,,,Automatic,81,,,,71990,3.3,Budget,,
+Kinetic Green Zulu,Kinetic Green,"₹ 84,990  *",https://www.bikewale.com/kinetic-green-bikes/zulu/,,,Automatic,93,,,,84990,2,Budget,,
+KTM 200 Duke,KTM,"₹ 2,06,518  *",https://www.bikewale.com/ktm-bikes/duke-200/,199.5,35,6 Speed Manual,159,13.4,24.67,,206518,4.7,Premium,Medium,Low
+KTM 250 Duke,KTM,"₹ 2,27,635  *",https://www.bikewale.com/ktm-bikes/duke-250/,249.07,32,6 Speed Manual,162.8,15,30.57,,227635,4.8,Premium,High,Low
+KTM 390 Duke,KTM,"₹ 2,86,987  *",https://www.bikewale.com/ktm-bikes/390-duke/,349.32,28,6 Speed Manual,168.3,15,40.9,,286987,4.6,Premium,High,Low
+KTM 390 Adventure,KTM,"₹ 2,89,222  *",https://www.bikewale.com/ktm-bikes/390-adventure/,349.32,28,6 Speed Manual,181,14.5,40.93,,289222,4.4,Premium,High,Low
+KTM 160 Duke,KTM,"₹ 1,83,581  *",https://www.bikewale.com/ktm-bikes/160-duke/,164.2,36.5,6 Speed Manual,147,10.1,18.73,,183581,4.8,Mid-Range,Medium,Low
+KTM 390 Duke R,KTM,"₹ 3,48,626  *",https://www.bikewale.com/ktm-bikes/390-duke-r/,398.63,29,6 Speed Manual,168.3,15,45.3,,348626,4.8,Premium,High,Low
+KTM 250 Adventure,KTM,"₹ 2,53,621  *",https://www.bikewale.com/ktm-bikes/250-adventure/,248.76,31,6 Speed Manual,177,14.5,30.5,,253621,4.3,Premium,High,Low
+KTM RC 160,KTM,"₹ 2,01,014  *",https://www.bikewale.com/ktm-bikes/rc-160/,164.2,,6 Speed Manual,155,13.7,18.73,,201014,4.4,Premium,Medium,
+KTM 390 Adventure S,KTM,"₹ 4,06,746  *",https://www.bikewale.com/ktm-bikes/390-adventure-s/,398.63,26.5,6 Speed Manual,182,14.5,45.3,,406746,4.9,Premium,High,Low
+KTM 390 Adventure R,KTM,"₹ 3,87,868  *",https://www.bikewale.com/ktm-bikes/390-adventure-r/,398.7,,6 Speed Manual,183,14,44.2,,387868,5,Premium,High,
+KTM 1390 Super Duke R,KTM,"₹ 22,95,800  *",https://www.bikewale.com/ktm-bikes/1390-super-duke-r/,1350,16.9,6 Speed Manual,210,17.5,187.7,,2295800,4.7,Premium,High,Low
+KTM RC 390,KTM,"₹ 3,33,532  *",https://www.bikewale.com/ktm-bikes/rc-390/,373.27,29,6 Speed Manual,172,13.7,42.9,,333532,4.7,Premium,High,Low
+KTM RC 200,KTM,"₹ 2,32,714  *",https://www.bikewale.com/ktm-bikes/rc-200/,199.5,43.5,6 Speed Manual,160,13.7,24.6,,232714,4.5,Premium,Medium,Medium
+KTM 390 Adventure X,KTM,"₹ 3,51,195  *",https://www.bikewale.com/ktm-bikes/390-adventure-x/,398.63,28,6 Speed Manual,181,14.5,45.3,,351195,4.7,Premium,High,Low
+KTM 390 Enduro R,KTM,"₹ 3,39,259  *",https://www.bikewale.com/ktm-bikes/390-enduro-r/,398.63,,6 Speed Manual,177,9,45.37,,339259,4.6,Premium,High,
+KTM 890 Duke R,KTM,"₹ 14,50,000  *",https://www.bikewale.com/ktm-bikes/890-duke-r/,889,21,6 Speed Manual,180,14,119,,1450000,4.4,Premium,High,Low
+KTM 1290 Super Adventure S,KTM,"₹ 22,73,900  *",https://www.bikewale.com/ktm-bikes/1290-super-adventure-s/,1301,17.5,6 Speed Manual,250,23,158,,2273900,5,Premium,High,Low
+KTM 890 Adventure R,KTM,"₹ 15,80,000  *",https://www.bikewale.com/ktm-bikes/890-adventure-r/,889,22.2,6 Speed Manual,215,20,103,,1580000,5,Premium,High,Low
+KTM 50 SX,KTM,"₹ 4,75,000  *",https://www.bikewale.com/ktm-bikes/50-sx/,49.9,,,45,2.3,5.3,,475000,3.7,Premium,Low,
+KTM 450 SX-F,KTM,"₹ 10,25,100  *",https://www.bikewale.com/ktm-bikes/450-sx-f/,449.9,,5 Speed Manual,107,7.2,62.1,,1025100,4.7,Premium,High,
+KTM 85 SX,KTM,"₹ 6,69,000  *",https://www.bikewale.com/ktm-bikes/85-sx/,84.9,,6 Speed Manual,75,5.2,15.5,,669000,3,Premium,Low,
+KTM 250 SX-F,KTM,"₹ 9,58,000  *",https://www.bikewale.com/ktm-bikes/250-sx-f/,249.9,,5 Speed Manual,104,7.2,46.1,,958000,4.7,Premium,High,
+KTM 350 EXC-F,KTM,"₹ 12,95,800  *",https://www.bikewale.com/ktm-bikes/350-exc-f/,349.7,,6 Speed Manual,103.2,8.5,44.3,,1295800,4.5,Premium,High,
+KTM 65 SX,KTM,"₹ 5,46,500  *",https://www.bikewale.com/ktm-bikes/65-sx/,64.9,,6 Speed Manual,62,4.5,11.2,,546500,4.7,Premium,Low,
+Lectrix Zyro,Lectrix,"₹ 51,741  *",https://www.bikewale.com/lectrix-bikes/zyro/,,,Automatic,,,,,51741,2.5,Budget,,
+Lectrix SX25,Lectrix,"₹ 54,999  *",https://www.bikewale.com/lectrix-bikes/sx25/,,,Automatic,70,,,,54999,4.4,Budget,,
+Lectrix Nduro,Lectrix,"₹ 94,753  *",https://www.bikewale.com/lectrix-bikes/nduro/,,,Automatic,117,,,,94753,4.4,Budget,,
+Lectrix LXS 3.0,Lectrix,"₹ 91,990  *",https://www.bikewale.com/lectrix-bikes/lxs-30/,,,Automatic,134,,,,91990,4.7,Budget,,
+Lectrix LXS 2.0,Lectrix,"₹ 84,990  *",https://www.bikewale.com/lectrix-bikes/lxs-2/,,,Automatic,100,,,,84990,2.5,Budget,,
+Matter AERA,Matter,"₹ 1,82,567  *",https://www.bikewale.com/matter-bikes/aera/,,,,168,,,,182567,4.4,Mid-Range,,
+Moto Guzzi V85 TT,Moto Guzzi,"₹ 16,45,802  *",https://www.bikewale.com/motoguzzi-bikes/v85-tt/,853,23.8,6 Speed Manual,230,23,75.09,,1645802,5,Premium,High,Low
+Moto Morini Seiemmezzo,Moto Morini,"₹ 4,39,000  *",https://www.bikewale.com/motomorini-bikes/seiemmezzo/,649,,6 Speed Manual,215,15.5,54.24,,439000,4.5,Premium,High,
+Moto Morini X-Cape,Moto Morini,"₹ 6,40,000  *",https://www.bikewale.com/motomorini-bikes/x-cape/,649,20,6 Speed Manual,215,18,59.17,,640000,4.1,Premium,High,Low
+Numeros Diplos,Numeros,"₹ 1,34,999  *",https://www.bikewale.com/numeros-bikes/diplos/,,,Automatic,140,,,,134999,4.8,Mid-Range,,
+Numeros n-First,Numeros,"₹ 1,14,999  *",https://www.bikewale.com/numeros-bikes/n-first/,,,Automatic,109,,,,114999,4.1,Mid-Range,,
+Oben Rorr EVO,Oben,"₹ 1,39,999  *",https://www.bikewale.com/oben-bikes/rorr-evo/,,,Automatic,140,,,,139999,4.6,Mid-Range,,
+Oben Rorr EZ Sigma,Oben,"₹ 1,09,999  *",https://www.bikewale.com/oben-bikes/rorr-ez-sigma/,,,Automatic,143,,,,109999,4.6,Mid-Range,,
+Odysse Evoqis,Odysse,"₹ 1,18,000  *",https://www.bikewale.com/odysse-bikes/evoqis/,,,Automatic,150,,,,118000,3.9,Mid-Range,,
+Odysse E2Go,Odysse,"₹ 71,100  *",https://www.bikewale.com/odysse-bikes/e2go/,,,Automatic,90,,,,71100,4.5,Budget,,
+Odysse Hawk,Odysse,"₹ 99,400  *",https://www.bikewale.com/odysse-bikes/hawk/,,,Automatic,128,,,,99400,3,Budget,,
+Odysse Racer,Odysse,"₹ 1,00,450  *",https://www.bikewale.com/odysse-bikes/racer/,,,Automatic,107,,,,100450,2.5,Mid-Range,,
+Odysse Trot,Odysse,"₹ 99,999  *",https://www.bikewale.com/odysse-bikes/trot/,,,Automatic,110,,,,99999,3.9,Budget,,
+Odysse Vader,Odysse,"₹ 1,61,574  *",https://www.bikewale.com/odysse-bikes/vader/,,,Automatic,128,,,,161574,4.9,Mid-Range,,
+Okinawa R30,Okinawa,"₹ 61,998  *",https://www.bikewale.com/okinawa-bikes/r30/,,,Automatic,,,,,61998,3.4,Budget,,
+Okinawa Lite,Okinawa,"₹ 69,093  *",https://www.bikewale.com/okinawa-bikes/lite/,,,Automatic,,,,,69093,4,Budget,,
+Okinawa Praise,Okinawa,"₹ 85,215  *",https://www.bikewale.com/okinawa-bikes/praise/,,,Automatic,,,,,85215,2.6,Budget,,
+Okinawa Ridge Plus,Okinawa,"₹ 90,606  *",https://www.bikewale.com/okinawa-bikes/ridge-plus/,,,Automatic,,,,,90606,3.1,Budget,,
+Okinawa i-Praise,Okinawa,"₹ 1,23,190  *",https://www.bikewale.com/okinawa-bikes/i-praise/,,,Automatic,,,,,123190,3.5,Mid-Range,,
+Okinawa OKHI-90,Okinawa,"₹ 1,49,991  *",https://www.bikewale.com/okinawa-bikes/okhi-90/,,,Automatic,,,,,149991,3.8,Mid-Range,,
+Okinawa Dual 100,Okinawa,"₹ 1,19,085  *",https://www.bikewale.com/okinawa-bikes/dual-100/,,,Automatic,,,,,119085,2.5,Mid-Range,,
+Okinawa Ridge 100,Okinawa,"₹ 1,15,311  *",https://www.bikewale.com/okinawa-bikes/ridge-100/,,,Automatic,,,,,115311,5,Mid-Range,,
+OLA S1 X,Ola,"₹ 89,999  *",https://www.bikewale.com/ola-bikes/s1-x/,,,Automatic,105,,,,89999,4,Budget,,
+OLA S1 Z,Ola,"₹ 79,999  *",https://www.bikewale.com/ola-bikes/s1-z/,,,Automatic,123.2,,,,79999,4.3,Budget,,
+OLA Roadster Pro,Ola,"₹ 1,99,999  *",https://www.bikewale.com/ola-bikes/roadster-pro/,,,Automatic,,,,,199999,4.8,Mid-Range,,
+OLA Roadster,Ola,"₹ 1,04,999  *",https://www.bikewale.com/ola-bikes/roadster/,,,Automatic,,,,,104999,4.6,Mid-Range,,
+OLA S1 Pro,Ola,"₹ 1,35,846  *",https://www.bikewale.com/ola-bikes/s1-pro/,,,Automatic,109,,,,135846,3.1,Mid-Range,,
+OLA Roadster X,Ola,"₹ 1,00,400  *",https://www.bikewale.com/ola-bikes/roadster-x/,,,Automatic,127,,,,100400,4.4,Mid-Range,,
+OLA Roadster X Plus,Ola,"₹ 1,29,152  *",https://www.bikewale.com/ola-bikes/roadster-x-plus/,,,,131.4,,,,129152,4.1,Mid-Range,,
+OPG Mobility Faast F4,Okaya,"₹ 1,27,482  *",https://www.bikewale.com/opg-mobility-bikes/faast/,,,Automatic,,,,,127482,3.8,Mid-Range,,
+OPG Mobility Freedum,Okaya,"₹ 74,676  *",https://www.bikewale.com/opg-mobility-bikes/freedum/,,,Automatic,,,,,74676,2.8,Budget,,
+OPG Mobility Faast F2B,Okaya,"₹ 1,00,309  *",https://www.bikewale.com/opg-mobility-bikes/faast-f2b/,,,Automatic,,,,,100309,3.3,Mid-Range,,
+OPG Mobility Faast F2F,Okaya,"₹ 81,999  *",https://www.bikewale.com/opg-mobility-bikes/faast-f2f/,,,Automatic,,,,,81999,3.8,Budget,,
+PURE EV EPluto 7G,PURE EV,"₹ 86,089  *",https://www.bikewale.com/pureev-bikes/epluto-7g/,,,Automatic,76,,,,86089,2.4,Budget,,
+PURE EV EcoDryft,PURE EV,"₹ 1,18,699  *",https://www.bikewale.com/pureev-bikes/ecodryft/,,,Automatic,101,,,,118699,4.4,Mid-Range,,
+PURE EV ETrance Neo,PURE EV,"₹ 84,836  *",https://www.bikewale.com/pureev-bikes/etrance-neo/,,,Automatic,86,,,,84836,3.4,Budget,,
+PURE EV Etryst 350,PURE EV,"₹ 1,49,999  *",https://www.bikewale.com/pureev-bikes/etryst-350/,,,Automatic,120,,,,149999,3.8,Mid-Range,,
+QJ Motor SRV 300,QJ Motor,"₹ 3,29,000  *",https://www.bikewale.com/qjmotor-bikes/srv-300/,296,29,6 Speed Manual,164,13.5,30.72,,329000,3.4,Premium,High,Low
+QJ Motor SRC 250,QJ Motor,"₹ 1,37,000  *",https://www.bikewale.com/qjmotor-bikes/src-250/,249,39,5 Speed Manual,163,14,17.16,,137000,4.5,Mid-Range,High,Low
+QJ Motor SRC 500,QJ Motor,"₹ 2,10,000  *",https://www.bikewale.com/qjmotor-bikes/src-500/,480,31,5 Speed Manual,205,15.5,25.15,,210000,4.2,Premium,High,Low
+QJ Motor SRK 400,QJ Motor,"₹ 3,99,000  *",https://www.bikewale.com/qjmotor-bikes/srk-400/,400,25,6 Speed Manual,186,13.5,40.34,,399000,4.8,Premium,High,Low
+Quantum Energy Plasma,Quantum Energy,"₹ 89,999  *",https://www.bikewale.com/quantum-energy-bikes/plasma/,,,Automatic,98,,,,89999,5,Budget,,
+Quantum Energy Bziness,Quantum Energy,"₹ 95,000  *",https://www.bikewale.com/quantum-energy-bikes/bziness/,,,Automatic,104,,,,95000,5,Budget,,
+Raptee HV T30,raptee,"₹ 2,39,000  *",https://www.bikewale.com/raptee-bikes/t30/,,,Automatic,177,,,,239000,3.2,Premium,,
+Revolt RV400,Revolt,"₹ 1,29,950  *",https://www.bikewale.com/revolt-bikes/rv400/,,,Automatic,108,,,,129950,3.8,Mid-Range,,
+Revolt RV1,Revolt,"₹ 99,999  *",https://www.bikewale.com/revolt-bikes/rv1/,,,Automatic,108,,,,99999,4.4,Budget,,
+Revolt RVX,Revolt,"₹ 1,29,996  *",https://www.bikewale.com/revolt-bikes/rvx/,,,Automatic,120,,,,129996,3.8,Mid-Range,,
+Revolt RV BlazeX,Revolt,"₹ 1,34,990  *",https://www.bikewale.com/revolt-bikes/rv-blazex/,,,Automatic,113,,,,134990,4.5,Mid-Range,,
+River Indie,River,"₹ 1,58,576  *",https://www.bikewale.com/river-bikes/indie/,,,Automatic,135,,,,158576,4.3,Mid-Range,,
+Royal Enfield Hunter 350,Royal Enfield,"₹ 1,37,640  *",https://www.bikewale.com/royalenfield-bikes/hunter-350/,349.34,36.2,5 Speed Manual,181,13,20.2,,137640,4.7,Mid-Range,High,Low
+Royal Enfield Classic 350,Royal Enfield,"₹ 1,88,934  *",https://www.bikewale.com/royalenfield-bikes/classic-350/,349,35,5 Speed Manual,195,13,20.2,,188934,4.6,Mid-Range,High,Low
+Royal Enfield Bullet 350,Royal Enfield,"₹ 1,66,981  *",https://www.bikewale.com/royalenfield-bikes/bullet/,349,35,5 Speed Manual,195,13,20.2,,166981,4.7,Mid-Range,High,Low
+Royal Enfield Continental GT 650,Royal Enfield,"₹ 3,58,427  *",https://www.bikewale.com/royalenfield-bikes/continental-gt-650/,648,25,6 Speed Manual,211,12.5,47,,358427,4.7,Premium,High,Low
+Royal Enfield Guerrilla 450,Royal Enfield,"₹ 2,59,498  *",https://www.bikewale.com/royalenfield-bikes/guerrilla-450/,452,28,6 Speed Manual,185,11,39.47,,259498,4.6,Premium,High,Low
+Royal Enfield Meteor 350,Royal Enfield,"₹ 2,01,052  *",https://www.bikewale.com/royalenfield-bikes/meteor-350/,349.34,32,5 Speed Manual,191,15,20.2,,201052,4.6,Premium,High,Low
+Royal Enfield Himalayan 450,Royal Enfield,"₹ 3,08,029  *",https://www.bikewale.com/royalenfield-bikes/himalayan/,451.65,29,6 Speed Manual,196,17,39.47,,308029,4.7,Premium,High,Low
+Royal Enfield Shotgun 650,Royal Enfield,"₹ 4,01,002  *",https://www.bikewale.com/royalenfield-bikes/shotgun-650/,648,22,6 Speed Manual,240,13.8,46.39,,401002,4.8,Premium,High,Low
+Royal Enfield Himalayan 440,Royal Enfield,"₹ 2,29,900  *",https://www.bikewale.com/royalenfield-bikes/himalayan-440/,443,31.5,6 Speed Manual,199,15,25.4,,229900,4.6,Premium,High,Low
+Royal Enfield Super Meteor 650,Royal Enfield,"₹ 4,05,988  *",https://www.bikewale.com/royalenfield-bikes/super-meteor-650/,648,23.7,6 Speed Manual,241,15.7,46.3,,405988,4.8,Premium,High,Low
+Royal Enfield Interceptor 650,Royal Enfield,"₹ 3,37,909  *",https://www.bikewale.com/royalenfield-bikes/interceptor/,648,23,6 Speed Manual,218,13.7,47,,337909,4.6,Premium,High,Low
+Royal Enfield Goan Classic 350,Royal Enfield,"₹ 2,27,114  *",https://www.bikewale.com/royalenfield-bikes/goan-classic-350/,349,36.2,5 Speed Manual,197,13,20.2,,227114,4.8,Premium,High,Low
+Royal Enfield Classic 650,Royal Enfield,"₹ 3,67,592  *",https://www.bikewale.com/royalenfield-bikes/classic-650/,647.95,26.5,6 Speed Manual,243,14.7,46.39,,367592,4.7,Premium,High,Low
+Royal Enfield Scram 440,Royal Enfield,"₹ 2,24,381  *",https://www.bikewale.com/royalenfield-bikes/scram-440/,443,30,6 Speed Manual,196,15,25.4,,224381,4.4,Premium,High,Low
+Royal Enfield Bear 650,Royal Enfield,"₹ 3,78,208  *",https://www.bikewale.com/royalenfield-bikes/bear-650/,648,22,6 Speed Manual,216,13.7,46.8,,378208,4.4,Premium,High,Low
+Royal Enfield Flying Flea C6,Royal Enfield,"₹ 2,79,000  *",https://www.bikewale.com/royalenfield-bikes/flying-flea/,,,Automatic,124,,,,279000,3.4,Premium,,
+Royal Enfield Bullet 650,Royal Enfield,"₹ 3,64,856  *",https://www.bikewale.com/royalenfield-bikes/bullet-650/,647.95,,6 Speed Manual,243,14.8,46.39,,364856,4.3,Premium,High,
+Simple Wave,Simple Energy,"₹ 1,09,999  *",https://www.bikewale.com/simple-bikes/wave/,,,Automatic,,,,,109999,4.4,Mid-Range,,
+Simple One,Simple Energy,"₹ 2,04,999  *",https://www.bikewale.com/simple-bikes/one/,,,Automatic,129,,,,204999,4.2,Premium,,
+Simple Ultra,Simple Energy,"₹ 2,44,999  *",https://www.bikewale.com/simple-bikes/ultra/,,,Automatic,139,,,,244999,4,Premium,,
+Suzuki Access 125,Suzuki,"₹ 85,577  *",https://www.bikewale.com/suzuki-bikes/access-125/,124,47,Automatic,106,5.3,8.3,,85577,4.6,Budget,Low,Medium
+Suzuki V-Strom SX,Suzuki,"₹ 2,04,619  *",https://www.bikewale.com/suzuki-bikes/v-strom-sx/,249,36,6 Speed Manual,167,12,26.1,,204619,4.6,Premium,High,Low
+Suzuki Hayabusa,Suzuki,"₹ 18,99,000  *",https://www.bikewale.com/suzuki-bikes/hayabusa/,1340,18,6 Speed Manual,266,20,190,,1899000,4.8,Premium,High,Low
+Suzuki Burgman Street 125,Suzuki,"₹ 1,07,423  *",https://www.bikewale.com/suzuki-bikes/burgman-street-125/,124,58.5,Automatic,114,5.5,8.31,,107423,4.5,Mid-Range,Low,Medium
+Suzuki Gixxer SF,Suzuki,"₹ 1,43,257  *",https://www.bikewale.com/suzuki-bikes/gixxer-sf/,155,45,5 Speed Manual,148,12,13.4,,143257,4.5,Mid-Range,Medium,Medium
+Suzuki Gixxer SF 250,Suzuki,"₹ 1,95,312  *",https://www.bikewale.com/suzuki-bikes/gixxer-sf-250/,249,35,6 Speed Manual,161,12,26.13,,195312,4.6,Mid-Range,High,Low
+Suzuki Gixxer,Suzuki,"₹ 1,29,434  *",https://www.bikewale.com/suzuki-bikes/gixxer/,155,45,5 Speed Manual,141,12,13.41,,129434,4.4,Mid-Range,Medium,Medium
+Suzuki Burgman Street EX,Suzuki,"₹ 1,16,619  *",https://www.bikewale.com/suzuki-bikes/burgman-street-ex/,124,58.5,Automatic,111,5.5,8.48,,116619,4.5,Mid-Range,Low,Medium
+Suzuki Avenis 125,Suzuki,"₹ 94,353  *",https://www.bikewale.com/suzuki-bikes/avenis/,124.3,49.6,Automatic,106,5.2,8.58,,94353,4.6,Budget,Low,Medium
+Suzuki E Access,Suzuki,"₹ 1,78,194  *",https://www.bikewale.com/suzuki-bikes/e-access/,,,Automatic,122,,,,178194,3.9,Mid-Range,,
+Suzuki GSX-8R,Suzuki,"₹ 9,91,228  *",https://www.bikewale.com/suzuki-bikes/gsx-8r/,776,23.8,6 Speed Manual,205,14,81.8,,991228,4.6,Premium,High,Low
+Suzuki Gixxer SF 250 Flex Fuel,Suzuki,"₹ 2,00,846  *",https://www.bikewale.com/suzuki-bikes/gixxer-sf-250-flex-fuel/,249,35,6 Speed Manual,161,12,26.13,,200846,4.9,Premium,High,Low
+Suzuki Gixxer 250,Suzuki,"₹ 1,84,521  *",https://www.bikewale.com/suzuki-bikes/gixxer-250/,249,35,6 Speed Manual,156,12,26.13,,184521,4.7,Mid-Range,High,Low
+Suzuki V-Strom 800 DE,Suzuki,"₹ 11,03,440  *",https://www.bikewale.com/suzuki-bikes/v-strom-800-de/,776,22.7,6 Speed Manual,232,20,83,,1103440,5,Premium,High,Low
+Triumph Bonneville T40,Triumph,"₹ 2,55,167  *",https://www.bikewale.com/triumph-bikes/bonneville-t40/,349,32.5,6 Speed Manual,195,14,28.6,,255167,4.6,Premium,High,Low
+Triumph Speed 400,Triumph,"₹ 2,35,484  *",https://www.bikewale.com/triumph-bikes/speed-400/,349,28,6 Speed Manual,179,13,36.49,,235484,4.2,Premium,High,Low
+Triumph Street Triple 798 RS,Triumph,"₹ 14,39,000  *",https://www.bikewale.com/triumph-bikes/street-triple-798-rs/,798,,6 Speed Manual,183,15,133,,1439000,4.6,Premium,High,
+Triumph Speed T4,Triumph,"₹ 2,10,278  *",https://www.bikewale.com/triumph-bikes/speed-t4/,349,30,6 Speed Manual,180,13,28.6,,210278,4.4,Premium,High,Low
+Triumph Scrambler 400 X,Triumph,"₹ 2,66,312  *",https://www.bikewale.com/triumph-bikes/scrambler-400-x/,349,27,6 Speed Manual,185,13,36.49,,266312,4.2,Premium,High,Low
+Triumph Tracker 400,Triumph,"₹ 2,43,248  *",https://www.bikewale.com/triumph-bikes/tracker-400/,349,27.7,6 Speed Manual,183,13,39.45,,243248,4.6,Premium,High,Low
+Triumph Street Triple RS,Triumph,"₹ 13,22,800  *",https://www.bikewale.com/triumph-bikes/street-triple-rs/,765,19,6 Speed Manual,188,15,128.2,,1322800,4.8,Premium,High,Low
+Triumph Thruxton 400,Triumph,"₹ 2,76,655  *",https://www.bikewale.com/triumph-bikes/thruxton-400/,349,27,6 Speed Manual,190,13,39.45,,276655,4.2,Premium,High,Low
+Triumph Bonneville Bobber,Triumph,"₹ 13,51,600  *",https://www.bikewale.com/triumph-bikes/bonneville-bobber/,1200,21.7,6 Speed Manual,251,12,76.9,,1351600,4.1,Premium,High,Low
+Triumph Daytona 660,Triumph,"₹ 9,88,400  *",https://www.bikewale.com/triumph-bikes/daytona-660/,660,20,6 Speed Manual,201,14,93.87,,988400,4.4,Premium,High,Low
+Triumph Rocket 3,Triumph,"₹ 24,03,100  *",https://www.bikewale.com/triumph-bikes/rocket-3/,2458,14.6,6 Speed Manual,304,18,165,,2403100,4.7,Premium,High,Low
+Triumph Scrambler 400 XC,Triumph,"₹ 3,00,800  *",https://www.bikewale.com/triumph-bikes/scrambler-400-xc/,349,26,6 Speed Manual,185,13,36.49,,300800,3.5,Premium,High,Low
+Triumph Trident 660,Triumph,"₹ 8,99,000  *",https://www.bikewale.com/triumph-bikes/trident-660/,660,15,6 Speed Manual,189,14,80,,899000,4.4,Premium,High,Low
+Triumph Bonneville T120,Triumph,"₹ 12,17,000  *",https://www.bikewale.com/triumph-bikes/bonneville-t120/,1200,21,6 Speed Manual,236,14.5,78.9,,1217000,2.5,Premium,High,Low
+Triumph Street Triple R,Triumph,"₹ 11,16,300  *",https://www.bikewale.com/triumph-bikes/street-triple-r/,765,19,6 Speed Manual,168,15,118.4,,1116300,4.8,Premium,High,Low
+Triumph Speed Twin 900,Triumph,"₹ 9,71,300  *",https://www.bikewale.com/triumph-bikes/speed-twin-900/,900,24,5 Speed Manual,216,12,64,,971300,4.7,Premium,High,Low
+Triumph Tiger 900,Triumph,"₹ 14,40,000  *",https://www.bikewale.com/triumph-bikes/tiger-900/,888,21.2,6 Speed Manual,219,20,106.5,,1440000,5,Premium,High,Low
+Triumph Speed Triple 1200 RS,Triumph,"₹ 21,75,900  *",https://www.bikewale.com/triumph-bikes/speed-triple-1200-rs/,1160,18,6 Speed Manual,199,15.5,180.5,,2175900,5,Premium,High,Low
+Triumph Bonneville T100,Triumph,"₹ 10,85,400  *",https://www.bikewale.com/triumph-bikes/bonneville-t100/,900,24,5 Speed Manual,228,14.5,64.1,,1085400,5,Premium,High,Low
+Triumph Speed Twin 1200,Triumph,"₹ 13,83,800  *",https://www.bikewale.com/triumph-bikes/speed-twin-1200/,1200,,6 Speed Manual,216,14.5,103.5,,1383800,4.6,Premium,High,
+Triumph Street Triple RX,Triumph,"₹ 13,90,600  *",https://www.bikewale.com/triumph-bikes/street-triple-rx/,765,19,6 Speed Manual,168,15,128.2,,1390600,3,Premium,High,Low
+Triumph Scrambler 900,Triumph,"₹ 10,74,700  *",https://www.bikewale.com/triumph-bikes/scrambler-900/,900,23,5 Speed Manual,223,12,64.1,,1074700,4.7,Premium,High,Low
+Triumph Tiger Sport 660,Triumph,"₹ 9,45,000  *",https://www.bikewale.com/triumph-bikes/tiger-sport-660/,660,22,6 Speed Manual,206,17.2,80,,945000,4.6,Premium,High,Low
+Triumph Tiger 1200,Triumph,"₹ 19,39,000  *",https://www.bikewale.com/triumph-bikes/tiger-1200/,1160,18,6 Speed Manual,245,20,148,,1939000,4.7,Premium,High,Low
+Triumph Speed Twin 1200 Cafe Racer Edition,Triumph,"₹ 17,99,000  *",https://www.bikewale.com/triumph-bikes/speed-twin-1200-cafe-racer-edition/,1200,,6 Speed Manual,216,14.5,103.5,,1799000,4.6,Premium,High,
+Triumph Bonneville Speedmaster,Triumph,"₹ 13,51,600  *",https://www.bikewale.com/triumph-bikes/bonneville-speedmaster/,1200,21.7,6 Speed Manual,263,12,76.9,,1351600,2,Premium,High,Low
+Triumph Scrambler 1200,Triumph,"₹ 12,64,100  *",https://www.bikewale.com/triumph-bikes/scrambler-1200/,1200,,6 Speed Manual,228,15,89,,1264100,4,Premium,High,
+Triumph New Tiger 1200,Triumph,"₹ 20,99,000  *",https://www.bikewale.com/triumph-bikes/new-tiger-1200/,1160,,6 Speed Manual,250,20,155.8,,2099000,4.6,Premium,High,
+Triumph Speed Twin 1200 TFC,Triumph,"₹ 20,99,000  *",https://www.bikewale.com/triumph-bikes/speed-twin-1200-tfc/,1200,,6 Speed Manual,216,14.5,103.5,,2099000,2.7,Premium,High,
+Triumph Tiger 900 Alpine Edition,Triumph,"₹ 15,35,000  *",https://www.bikewale.com/triumph-bikes/tiger-900-alpine-edition/,888,21.2,6 Speed Manual,219,20,106.5,,1535000,4.6,Premium,High,Low
+Triumph Tiger 900 Desert Edition,Triumph,"₹ 16,05,000  *",https://www.bikewale.com/triumph-bikes/tiger-900-desert-edition/,888,21.2,6 Speed Manual,219,20,106.5,,1605000,2.5,Premium,High,Low
+TVS iQube,TVS,"₹ 1,19,547  *",https://www.bikewale.com/tvs-bikes/iqube/,,,Automatic,115,,,,119547,3.6,Mid-Range,,
+TVS Ronin,TVS,"₹ 1,30,809  *",https://www.bikewale.com/tvs-bikes/ronin/,225.9,42,5 Speed Manual,159,14,20.1,,130809,4.6,Mid-Range,High,Medium
+TVS Apache RTR 160,TVS,"₹ 1,10,528  *",https://www.bikewale.com/tvs-bikes/apache-160/,159.7,61,5 Speed Manual,137,12,15.82,,110528,4.5,Mid-Range,Medium,High
+TVS Raider 125,TVS,"₹ 86,939  *",https://www.bikewale.com/tvs-bikes/raider-125/,124.8,56.7,5 Speed Manual,123,10,11.2,,86939,4.4,Budget,Low,Medium
+TVS Apache RR 310,TVS,"₹ 2,67,165  *",https://www.bikewale.com/tvs-bikes/apache-rr-310/,312.2,34.7,6 Speed Manual,174,11,37.54,,267165,4.7,Premium,High,Low
+TVS Ntorq 125,TVS,"₹ 91,553  *",https://www.bikewale.com/tvs-bikes/ntorq-125/,124.8,48.5,Automatic,111,5.8,9.25,,91553,4.4,Budget,Low,Medium
+TVS Jupiter 125,TVS,"₹ 88,742  *",https://www.bikewale.com/tvs-bikes/jupiter-125/,124.8,50,Automatic,108,5.1,8.04,,88742,4.1,Budget,Low,Medium
+TVS Jupiter,TVS,"₹ 77,935  *",https://www.bikewale.com/tvs-bikes/jupiter/,113.3,53.84,Automatic,105,5.1,7.91,,77935,4.5,Budget,Low,Medium
+TVS Apache RTR 160 4V,TVS,"₹ 1,16,488  *",https://www.bikewale.com/tvs-bikes/apache-rtr-160-4v/,159.7,41.4,5 Speed Manual,144,12,17.31,,116488,4.5,Mid-Range,Medium,Medium
+TVS Ntorq 150,TVS,"₹ 1,13,424  *",https://www.bikewale.com/tvs-bikes/ntorq-150/,149.7,41,Automatic,115,5.8,13,,113424,4.5,Mid-Range,Medium,Medium
+TVS Orbiter,TVS,"₹ 1,02,461  *",https://www.bikewale.com/tvs-bikes/orbiter/,,,Automatic,101,,,,102461,4.4,Mid-Range,,
+TVS Apache RTR 310,TVS,"₹ 2,29,990  *",https://www.bikewale.com/tvs-bikes/apache-rtr-310/,312.12,30,6 Speed Manual,169,11,35.08,,229990,4.8,Premium,High,Low
+TVS XL 100 Heavy Duty,TVS,"₹ 47,932  *",https://www.bikewale.com/tvs-bikes/xl-100-heavy-duty/,99.7,57,Automatic,88,4,4.3,,47932,4.4,Budget,Low,Medium
+TVS Radeon,TVS,"₹ 73,710  *",https://www.bikewale.com/tvs-bikes/radeon/,109.7,63,4 Speed Manual,113,10,8.08,,73710,4.3,Budget,Low,High
+TVS Apache RTR 200 4V,TVS,"₹ 1,38,404  *",https://www.bikewale.com/tvs-bikes/apache-200/,197.75,41.9,5 Speed Manual,152,12,20.54,,138404,4.5,Mid-Range,Medium,Medium
+TVS Apache RTX,TVS,"₹ 1,99,496  *",https://www.bikewale.com/tvs-bikes/apache-rtx/,299,32.5,6 Speed Manual,180,12.5,35.5,,199496,4.7,Mid-Range,High,Low
+TVS Sport,TVS,"₹ 65,707  *",https://www.bikewale.com/tvs-bikes/sport/,109.7,80,4 Speed Manual,112,10,8.08,,65707,4.4,Budget,Low,High
+TVS XL 100 Comfort,TVS,"₹ 60,348  *",https://www.bikewale.com/tvs-bikes/xl-100-comfort/,99.7,55,Automatic,89,4,4.29,,60348,4.2,Budget,Low,Medium
+TVS Apache RTR 180,TVS,"₹ 1,28,572  *",https://www.bikewale.com/tvs-bikes/apache-180/,177.4,42,5 Speed Manual,140,12,16.78,,128572,4.6,Mid-Range,Medium,Medium
+TVS Zest 110,TVS,"₹ 71,153  *",https://www.bikewale.com/tvs-bikes/zest-110/,109.7,46,Automatic,103,5,7.71,,71153,4.2,Budget,Low,Medium
+TVS X,TVS,"₹ 2,64,842  *",https://www.bikewale.com/tvs-bikes/x/,,,Automatic,,,,,264842,3.6,Premium,,
+Ultraviolette X-47 Venom,Ultraviolette,"₹ 2,65,000  *",https://www.bikewale.com/ultraviolette-bikes/x-47-venom/,,,Automatic,180,,40,,265000,3.6,Premium,,
+Ultraviolette F77 Mach 2,Ultraviolette,"₹ 3,09,000  *",https://www.bikewale.com/ultraviolette-bikes/f77-mach-2/,,,Automatic,197,,,,309000,4.7,Premium,,
+Ultraviolette F77 SuperStreet,Ultraviolette,"₹ 3,09,000  *",https://www.bikewale.com/ultraviolette-bikes/f77-superstreet/,,,Automatic,197,,,,309000,4.4,Premium,,
+Vespa ZX 125,Vespa,"₹ 1,18,706  *",https://www.bikewale.com/vespa-bikes/zx-125/,124.45,45,Automatic,115,7.4,9.65,,118706,4.5,Mid-Range,Low,Medium
+Vespa S 125,Vespa,"₹ 1,36,955  *",https://www.bikewale.com/vespa-bikes/s-125/,124.45,,Automatic,115,7.4,9.3,,136955,5,Mid-Range,Low,
+Vespa 150,Vespa,"₹ 1,46,707  *",https://www.bikewale.com/vespa-bikes/150/,149.5,,Automatic,115,7.4,11.2,,146707,3.4,Mid-Range,Medium,
+Vespa 125,Vespa,"₹ 1,32,671  *",https://www.bikewale.com/vespa-bikes/125/,124.45,38,Automatic,115,7.4,9.3,,132671,4.1,Mid-Range,Low,Low
+Vespa S 150,Vespa,"₹ 1,49,774  *",https://www.bikewale.com/vespa-bikes/s-150/,149.5,,Automatic,115,7.4,11.2,,149774,4.5,Mid-Range,Medium,
+Vespa Officina 8,Vespa,"₹ 1,40,492  *",https://www.bikewale.com/vespa-bikes/officina-8/,124.45,37.5,Automatic,115,7.4,9.3,,140492,2.5,Mid-Range,Low,Low
+VIDA VX2,Hero Vida,"₹ 1,09,936  *",https://www.bikewale.com/vida-bikes/vx2/,,,Automatic,,,,,109936,4.3,Mid-Range,,
+VIDA V2,Hero Vida,"₹ 1,50,245  *",https://www.bikewale.com/vida-bikes/v2/,,,Automatic,124,,,,150245,4.2,Mid-Range,,
+VLF Mobster,VLF,"₹ 1,36,999  *",https://www.bikewale.com/vlf-bikes/mobster/,124.6,46,Automatic,122,8,12,,136999,4.5,Mid-Range,Low,Medium
+VLF Tennis 1500,VLF,"₹ 1,20,225  *",https://www.bikewale.com/vlf-bikes/tennis-1500/,,,Automatic,88,,,,120225,3.3,Mid-Range,,
+VLF Strada,VLF,"₹ 1,19,999  *",https://www.bikewale.com/vlf-bikes/strada/,,,Automatic,98,,,,119999,3.3,Mid-Range,,
+Yamaha R15 V4,Yamaha,"₹ 1,75,691  *",https://www.bikewale.com/yamaha-bikes/r15/,155,46,6 Speed Manual,141,11,18.1,,175691,4.8,Mid-Range,Medium,Medium
+Yamaha MT 15 V2,Yamaha,"₹ 1,66,582  *",https://www.bikewale.com/yamaha-bikes/mt-15/,155,47,6 Speed Manual,141,10,18.1,,166582,4.7,Mid-Range,Medium,Medium
+Yamaha XSR 155,Yamaha,"₹ 1,50,957  *",https://www.bikewale.com/yamaha-bikes/xsr-155/,155,46,6 Speed Manual,137,10,18.1,,150957,4.5,Mid-Range,Medium,Medium
+Yamaha R2,Yamaha,"₹ 2,31,496  *",https://www.bikewale.com/yamaha-bikes/r2/,204,39,6 Speed Manual,149,12,26.5,,231496,4.5,Premium,High,Low
+Yamaha FZ S Hybrid,Yamaha,"₹ 1,41,761  *",https://www.bikewale.com/yamaha-bikes/fz-s-hybrid/,149,60,5 Speed Manual,136,13,12.2,,141761,4.6,Mid-Range,Medium,Medium
+Yamaha Ray ZR 125,Yamaha,"₹ 82,683  *",https://www.bikewale.com/yamaha-bikes/ray-zr-125/,125,49,Automatic,99,5.2,8.04,,82683,4.2,Budget,Low,Medium
+Yamaha FZ X,Yamaha,"₹ 1,26,538  *",https://www.bikewale.com/yamaha-bikes/fz-x/,149,47,5 Speed Manual,139,10,12.2,,126538,4,Mid-Range,Medium,Medium
+Yamaha FZS FI V4,Yamaha,"₹ 1,20,404  *",https://www.bikewale.com/yamaha-bikes/fzs-fi-v4/,149,60,5 Speed Manual,136,13,12.2,,120404,4.6,Mid-Range,Medium,Medium
+Yamaha Aerox 155,Yamaha,"₹ 1,46,265  *",https://www.bikewale.com/yamaha-bikes/aerox-155/,155,40,Automatic,126,5.5,14.75,,146265,4.5,Mid-Range,Medium,Low
+Yamaha FZ FI,Yamaha,"₹ 1,16,361  *",https://www.bikewale.com/yamaha-bikes/fz-v3/,149,46,5 Speed Manual,135,13,12.2,,116361,4.5,Mid-Range,Medium,Medium
+Yamaha FZ X Hybrid,Yamaha,"₹ 1,45,967  *",https://www.bikewale.com/yamaha-bikes/fz-x-hybrid/,149,51,5 Speed Manual,141,10,12.2,,145967,4.7,Mid-Range,Medium,Medium
+Yamaha FZ Blue Flex,Yamaha,"₹ 1,26,102  *",https://www.bikewale.com/yamaha-bikes/fz-flex/,149,50,5 Speed Manual,136,12,11.53,,126102,3.8,Mid-Range,Medium,Medium
+Yamaha Fascino 125,Yamaha,"₹ 81,255  *",https://www.bikewale.com/yamaha-bikes/fascino-125/,125,49,Automatic,99,5.2,8.04,,81255,4.4,Budget,Low,Medium
+Yamaha EC 06,Yamaha,"₹ 1,73,062  *",https://www.bikewale.com/yamaha-bikes/ec-06/,,,Automatic,132,,,,173062,4.8,Mid-Range,,
+Yamaha FZ Rave,Yamaha,"₹ 1,25,643  *",https://www.bikewale.com/yamaha-bikes/fz-rave/,149,50,5 Speed Manual,136,13,12.2,,125643,4.6,Mid-Range,Medium,Medium
+Yamaha R15S,Yamaha,"₹ 1,60,025  *",https://www.bikewale.com/yamaha-bikes/r15-s/,155,46,6 Speed Manual,142,11,18.1,,160025,4.8,Mid-Range,Medium,Medium
+Yamaha Aerox E,Yamaha,"₹ 2,81,648  *",https://www.bikewale.com/yamaha-bikes/aerox-e/,,,Automatic,139,,,,281648,4.8,Premium,,
+Yezdi Roadster,Yezdi,"₹ 2,01,928  *",https://www.bikewale.com/yezdi-bikes/roadster/,334,30,6 Speed Manual,184,12.5,28.7,,201928,4.4,Premium,High,Low
+Yezdi Adventure,Yezdi,"₹ 2,08,102  *",https://www.bikewale.com/yezdi-bikes/adventure/,334,30,6 Speed Manual,187,15.5,29.16,,208102,4.4,Premium,High,Low
+Yezdi Scrambler,Yezdi,"₹ 2,01,965  *",https://www.bikewale.com/yezdi-bikes/scrambler/,334,,6 Speed Manual,174,12.5,29.56,,201965,3.8,Premium,High,
+Yo Drift,Yo,"₹ 71,300  *",https://www.bikewale.com/yo-bikes/drift/,,,Automatic,59,,,,71300,3.7,Budget,,
+Yo Edge,Yo,"₹ 67,500  *",https://www.bikewale.com/yo-bikes/edge/,,,Automatic,59,,,,67500,4.1,Budget,,
+Zontes 350R,Zontes,"₹ 2,57,000  *",https://www.bikewale.com/zontes-bikes/350r/,348,32,6 Speed Manual,180,15,38.2,,257000,4.6,Premium,High,Low
+Zontes 350T,Zontes,"₹ 2,75,000  *",https://www.bikewale.com/zontes-bikes/350t/,348,29.5,6 Speed Manual,196,19,38.2,,275000,4.6,Premium,High,Low
+Zontes 350X,Zontes,"₹ 2,37,000  *",https://www.bikewale.com/zontes-bikes/350x/,348,35,6 Speed Manual,185,15,38.2,,237000,4.7,Premium,High,Low
+Zontes GK350,Zontes,"₹ 3,22,000  *",https://www.bikewale.com/zontes-bikes/gk350/,348,26.7,6 Speed Manual,188,17,38.2,,322000,4.6,Premium,High,Low
